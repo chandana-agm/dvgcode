@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "1. Welcome to GramSetu AI",
+    "start": 0.0,
+    "end": 20.0,
+    "desc": "Welcome to GramSetu AI, Karnataka's voice-first bridge for smallholder farmers. Right on the dashboard, farmers can switch between Kannada, Hindi, and English with real-time local weather forecasts.",
+    "mentor": "Zero-friction rural UI design: Multilingual switchers update all audio prompts and labels instantly."
+  },
+  {
+    "id": 2,
+    "title": "2. Audio-Visual Walkthrough",
+    "start": 20.0,
+    "end": 65.0,
+    "desc": "GramSetu features a dedicated one-minute Audio-Visual Walkthrough. Farmers can tap to hear spoken step-by-step guidance in their native language, explaining every service on the farm dashboard.",
+    "mentor": "Multimodal accessibility: Bridges the adoption barrier for elder and illiterate farmers."
+  },
+  {
+    "id": 3,
+    "title": "3. Swar Setu",
+    "start": 65.0,
+    "end": 85.0,
+    "desc": "Swar Setu is our conversational AI voice assistant. Farmers simply speak queries in conversational Kannada, Hindi, or English. Our NLP pipeline transcribes speech, detects intent, and provides instant audio advice.",
+    "mentor": "NLP Speech-to-Intent classification pipeline routes directly without manual nested menu navigation."
+  },
+  {
+    "id": 4,
+    "title": "4. Sarkar Setu",
+    "start": 85.0,
+    "end": 140.0,
+    "desc": "Sarkar Setu simplifies government schemes. Through a quick six-step questionnaire covering landholding, crops, and irrigation, our rule engine matches one hundred percent eligible welfare subsidies.",
+    "mentor": "Algorithmic scheme filtering with automated pre-requisite document verification checklist."
+  },
+  {
+    "id": 5,
+    "title": "5. Scheme Approval & Documents",
+    "start": 140.0,
+    "end": 195.0,
+    "desc": "Eligible subsidies like PM-Kisan Samman Nidhi are displayed with pre-requisite document checklists, including Aadhaar, Bank Passbook, and Pahani, with direct portal links.",
+    "mentor": "Automated document compliance guide reduces scheme rejection rates by over 80%."
+  },
+  {
+    "id": 6,
+    "title": "6. Harvest Rescue AI",
+    "start": 195.0,
+    "end": 235.0,
+    "desc": "Harvest Rescue AI protects farmers from distress selling. It calculates cold storage holding costs, transit fees, and predicted market returns, complete with village logistics pooling.",
+    "mentor": "Optimization decision engine: Evaluates storage holding costs vs projected market appreciation."
+  },
+  {
+    "id": 7,
+    "title": "7. Bhavishya Setu",
+    "start": 235.0,
+    "end": 265.0,
+    "desc": "Bhavishya Setu provides APMC mandi wholesale price intelligence with a fifteen-day predictive curve forecast and uncertainty bands to help farmers time their sales.",
+    "mentor": "Predictive APMC mandi price modeling: 15-day forecasting with uncertainty bounds."
+  },
+  {
+    "id": 8,
+    "title": "8. Storage Connect",
+    "start": 265.0,
+    "end": 290.0,
+    "desc": "Storage Connect offers real-time discovery of accredited cold storages and warehouses across Karnataka, showing live capacity in metric tonnes and daily rental rates.",
+    "mentor": "Direct APMC and private cold chain discovery saves up to 30% post-harvest spoilage loss."
+  },
+  {
+    "id": 9,
+    "title": "9. Green Mandi",
+    "start": 290.0,
+    "end": 300.0,
+    "desc": "Green Mandi connects farmers directly with retail buyers and supermarkets at zero percent middleman commission, ensuring instant fair payments.",
+    "mentor": "Market transparency: Eliminates 15-25% commission agent cuts through direct UPI settlement."
+  },
+  {
+    "id": 10,
+    "title": "10. Satya Ledger",
+    "start": 300.0,
+    "end": 310.0,
+    "desc": "Satya Ledger records tamper-proof digital voice agreements hashed with SHA-256 in compliance with Section 65B of the Indian IT Act 2000.",
+    "mentor": "Section 65B Indian IT Act 2000 legal evidentiary audit trail with SHA-256 tamper-proof seals."
+  },
+  {
+    "id": 11,
+    "title": "11. Market Prices",
+    "start": 310.0,
+    "end": 320.0,
+    "desc": "Market Prices provides direct APMC wholesale benchmark feeds for tomatoes, onions, and vegetables with daily price trend percentages.",
+    "mentor": "Transparent pricing intelligence benchmarks wholesale mandi rates before negotiations."
+  },
+  {
+    "id": 12,
+    "title": "12. Kisan Card & Conclusion",
+    "start": 320.0,
+    "end": 333.98,
+    "desc": "Every farmer receives a verified GramSetu Kisan Card with a dynamic QR code for instant identity, contract verification, and smallholder empowerment.",
+    "mentor": "Comprehensive agritech ecosystem: Delivers measurable economic empowerment to rural farmers."
+  }
+]

@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GramSetu AI — Official 1080p Walkthrough Tutorial</title>
+  <style>
+    :root {
+      --primary: #15803d;
+      --primary-dark: #166534;
+      --primary-light: #22c55e;
+      --bg: #0f172a;
+      --card-bg: #1e293b;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent: #facc15;
+      --border: #334155;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: rgba(15, 23, 42, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .badge {
+      background: #166534;
+      color: #86efac;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .main-layout {
+      display: grid;
+      grid-template-columns: 1fr 400px;
+      gap: 24px;
+      padding: 24px;
+      max-width: 1700px;
+      margin: 0 auto;
+      width: 100%;
+      flex: 1;
+    }
+    @media (max-width: 1150px) {
+      .main-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+    .video-viewport {
+      background: #000;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.5);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+    .stage-container {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    video {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #000;
+    }
+    .hud-overlay {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      right: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      pointer-events: none;
+      z-index: 10;
+    }
+    .chapter-tag {
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(6px);
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #22c55e;
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(1.2); }
+    }
+    .play-overlay-btn {
+      position: absolute;
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: rgba(21, 128, 61, 0.9);
+      border: 3px solid #86efac;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 0 30px rgba(34, 197, 94, 0.5);
+      transition: transform 0.2s, background 0.2s;
+      z-index: 20;
+    }
+    .play-overlay-btn:hover {
+      transform: scale(1.08);
+      background: rgba(22, 163, 74, 1);
+    }
+    .subtitles-bar {
+      background: rgba(15, 23, 42, 0.95);
+      padding: 14px 20px;
+      border-top: 1px solid var(--border);
+      min-height: 75px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .subtitle-primary {
+      font-size: 15px;
+      font-weight: 600;
+      color: #ffffff;
+      line-height: 1.4;
+      margin-bottom: 2px;
+    }
+    .subtitle-secondary {
+      font-size: 13px;
+      color: #86efac;
+      line-height: 1.3;
+    }
+    .controls-bar {
+      background: #1e293b;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      border-top: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+    .control-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .control-btn {
+      background: #334155;
+      color: #fff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 13px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.2s;
+    }
+    .control-btn:hover {
+      background: #475569;
+    }
+    .control-btn.primary {
+      background: var(--primary);
+    }
+    .control-btn.primary:hover {
+      background: var(--primary-light);
+    }
+    .timeline-container {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-top: 4px;
+    }
+    .timeline-progress {
+      flex: 1;
+      height: 7px;
+      background: #334155;
+      border-radius: 4px;
+      overflow: hidden;
+      cursor: pointer;
+      position: relative;
+    }
+    .progress-fill {
+      height: 100%;
+      background: var(--primary-light);
+      width: 0%;
+      transition: width 0.1s linear;
+    }
+    .time-display {
+      font-size: 12px;
+      font-family: monospace;
+      color: var(--text-muted);
+      min-width: 95px;
+      text-align: right;
+    }
+    .volume-slider {
+      width: 70px;
+      accent-color: var(--primary-light);
+      cursor: pointer;
+    }
+    .select-dropdown {
+      background: #334155;
+      color: #fff;
+      border: 1px solid #475569;
+      padding: 6px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .chapters-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      background: var(--card-bg);
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      padding: 16px;
+      overflow-y: auto;
+      max-height: 680px;
+    }
+    .chapter-item {
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .chapter-item:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.1);
+    }
+    .chapter-item.active {
+      background: rgba(21, 128, 61, 0.25);
+      border-color: var(--primary-light);
+    }
+    .chapter-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .chapter-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: #fff;
+    }
+    .chapter-time {
+      font-size: 11px;
+      color: var(--accent);
+      font-family: monospace;
+      font-weight: 600;
+    }
+    .chapter-desc {
+      font-size: 11px;
+      color: var(--text-muted);
+      line-height: 1.3;
+    }
+    .mentor-panel {
+      margin-top: 12px;
+      background: rgba(15, 23, 42, 0.7);
+      border-radius: 10px;
+      padding: 12px;
+      border: 1px solid #334155;
+    }
+    .mentor-panel h4 {
+      font-size: 12px;
+      color: var(--accent);
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .mentor-panel p {
+      font-size: 11px;
+      color: #cbd5e1;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-container">
+      <span style="font-size: 24px;">🌱</span>
+      <div>
+        <h1 style="font-size: 18px; font-weight: 700;">GramSetu AI</h1>
+        <p style="font-size: 12px; color: var(--text-muted);">ಕರ್ನಾಟಕ ರೈತರ ಧ್ವನಿ ಸೇತು • Official 1080p Walkthrough Tutorial</p>
+      </div>
+    </div>
+    <div style="display: flex; gap: 12px; align-items: center;">
+      <a id="downloadBtn" href="/tutorials/gramsetu_english.mp4" download="GramSetu_AI_Tutorial_English.mp4" class="control-btn" style="text-decoration: none;">
+        ⬇ Download MP4
+      </a>
+      <span class="badge">1080p HD • AI Narrated</span>
+      <select id="langSelect" class="select-dropdown">
+        <option value="en">English (Indian English)</option>
+        <option value="kn">Kannada (ಕನ್ನಡ)</option>
+        <option value="hi">Hindi (हिंदी)</option>
+      </select>
+    </div>
+  </header>
+
+  <div class="main-layout">
+    <!-- Left Column: Video Viewport -->
+    <div class="video-viewport">
+      <div class="stage-container" id="stageContainer">
+        <video id="mainVideo" preload="auto" playsinline>
+          <source id="videoSource" src="/tutorials/gramsetu_english.mp4" type="video/mp4">
+          <track id="videoTrack" kind="subtitles" src="/tutorials/gramsetu_english.vtt" srclang="en" label="English" default>
+          Your browser does not support HTML5 video.
+        </video>
+        
+        <div class="hud-overlay">
+          <div class="chapter-tag">
+            <span class="pulse-dot"></span>
+            <span id="hudChapter">Ch 1: Welcome to GramSetu AI</span>
+          </div>
+          <div class="chapter-tag" id="hudTime">00:00 / 04:33</div>
+        </div>
+
+        <div id="playOverlay" class="play-overlay-btn" title="Click to Play Tutorial">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="#ffffff" style="margin-left: 4px;">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Live Subtitle Area -->
+      <div class="subtitles-bar">
+        <div class="subtitle-primary" id="subPrimary">Welcome to GramSetu AI, Karnataka's voice-first intelligence platform built for smallholder farmers.</div>
+        <div class="subtitle-secondary" id="subSecondary">ಗ್ರಾಮಸೇತು AI ಗೆ ಸುಸ್ವಾಗತ. ಇದು ಕರ್ನಾಟಕದ ಸಣ್ಣ ಮತ್ತು ಅತಿ ಸಣ್ಣ ರೈತರಿಗಾಗಿ ರೂಪಿಸಲಾದ ಪ್ರಥಮ ಧ್ವನಿ ಆಧಾರಿತ ಕೃಷಿ ವೇದಿಕೆ.</div>
+      </div>
+
+      <!-- Controls -->
+      <div class="controls-bar">
+        <div class="timeline-container">
+          <div class="timeline-progress" id="progressBar">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <div class="time-display" id="timeDisplay">00:00 / 04:33</div>
+        </div>
+
+        <div class="control-group">
+          <button id="btnPlay" class="control-btn primary">▶ Play Tutorial</button>
+          <button id="btnPrev" class="control-btn" title="Previous Chapter">⏮ Prev</button>
+          <button id="btnNext" class="control-btn" title="Next Chapter">Next ⏭</button>
+          <button id="btnReplay" class="control-btn" title="Replay from start">🔄 Replay</button>
+        </div>
+
+        <div class="control-group">
+          <button id="btnMute" class="control-btn">🔊</button>
+          <input type="range" id="volumeSlider" class="volume-slider" min="0" max="1" step="0.05" value="1" title="Volume">
+          
+          <select id="speedSelect" class="select-dropdown" title="Playback Speed">
+            <option value="0.75">0.75x</option>
+            <option value="1" selected>1.0x</option>
+            <option value="1.25">1.25x</option>
+            <option value="1.5">1.5x</option>
+            <option value="2">2.0x</option>
+          </select>
+
+          <button id="btnCC" class="control-btn" style="background: #166534;">CC On</button>
+          <button id="btnFullscreen" class="control-btn">⛶ Fullscreen</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column: 12 Chapters & Mentor Highlights -->
+    <div class="chapters-list" id="chaptersList">
+      <h3 id="chaptersHeading" style="font-size: 14px; margin-bottom: 6px; color: #e2e8f0;">Tutorial Chapters (12 Modules)</h3>
+
+      <div class="chapter-item active" data-index="0">
+        <div class="chapter-header">
+          <span class="chapter-title">1. Welcome to GramSetu AI</span>
+          <span class="chapter-time">00:00</span>
+        </div>
+        <p class="chapter-desc">Multilingual toggle, weather forecast, and farmer greeting.</p>
+      </div>
+
+      <div class="chapter-item" data-index="1">
+        <div class="chapter-header">
+          <span class="chapter-title">2. Audio-Visual Walkthrough</span>
+          <span class="chapter-time">00:20</span>
+        </div>
+        <p class="chapter-desc">Interactive multimodal 1-minute audio guide for rural farmers.</p>
+      </div>
+
+      <div class="chapter-item" data-index="2">
+        <div class="chapter-header">
+          <span class="chapter-title">3. Swar Setu</span>
+          <span class="chapter-time">01:05</span>
+        </div>
+        <p class="chapter-desc">Conversational AI voice assistant with Kannada speech recognition.</p>
+      </div>
+
+      <div class="chapter-item" data-index="3">
+        <div class="chapter-header">
+          <span class="chapter-title">4. Sarkar Setu</span>
+          <span class="chapter-time">01:25</span>
+        </div>
+        <p class="chapter-desc">6-step personalized subsidy wizard matching government schemes.</p>
+      </div>
+
+      <div class="chapter-item" data-index="4">
+        <div class="chapter-header">
+          <span class="chapter-title">5. Scheme Approval & Documents</span>
+          <span class="chapter-time">02:20</span>
+        </div>
+        <p class="chapter-desc">PM-Kisan and Raitha Siri eligibility results with document checklist.</p>
+      </div>
+
+      <div class="chapter-item" data-index="5">
+        <div class="chapter-header">
+          <span class="chapter-title">6. Harvest Rescue AI</span>
+          <span class="chapter-time">03:15</span>
+        </div>
+        <p class="chapter-desc">Sell now vs cold storage decision engine and village transport pooling.</p>
+      </div>
+
+      <div class="chapter-item" data-index="6">
+        <div class="chapter-header">
+          <span class="chapter-title">7. Bhavishya Setu</span>
+          <span class="chapter-time">03:55</span>
+        </div>
+        <p class="chapter-desc">15-day APMC mandi price forecasting and price curve comparisons.</p>
+      </div>
+
+      <div class="chapter-item" data-index="7">
+        <div class="chapter-header">
+          <span class="chapter-title">8. Storage Connect</span>
+          <span class="chapter-time">04:25</span>
+        </div>
+        <p class="chapter-desc">Accredited cold storages discovery and live MT capacity reservation.</p>
+      </div>
+
+      <div class="chapter-item" data-index="8">
+        <div class="chapter-header">
+          <span class="chapter-title">9. Green Mandi</span>
+          <span class="chapter-time">04:50</span>
+        </div>
+        <p class="chapter-desc">Direct farmer-to-buyer marketplace with zero middleman commission.</p>
+      </div>
+
+      <div class="chapter-item" data-index="9">
+        <div class="chapter-header">
+          <span class="chapter-title">10. Satya Ledger</span>
+          <span class="chapter-time">05:00</span>
+        </div>
+        <p class="chapter-desc">Section 65B compliant SHA-256 tamper-proof voice contracts.</p>
+      </div>
+
+      <div class="chapter-item" data-index="10">
+        <div class="chapter-header">
+          <span class="chapter-title">11. Market Prices</span>
+          <span class="chapter-time">05:10</span>
+        </div>
+        <p class="chapter-desc">Live wholesale APMC mandi benchmark rates with percentage trends.</p>
+      </div>
+
+      <div class="chapter-item" data-index="11">
+        <div class="chapter-header">
+          <span class="chapter-title">12. Kisan Card & Conclusion</span>
+          <span class="chapter-time">05:20</span>
+        </div>
+        <p class="chapter-desc">Government-verified digital Kisan Card with dynamic QR verification.</p>
+      </div>
+
+      <!-- Mentor Callout Card -->
+      <div class="mentor-panel">
+        <h4 id="mentorPanelHeading">💡 Mentor Technical Takeaway</h4>
+        <p id="mentorPanelText">Zero-friction vernacular dashboard with real-time APMC weather integration and native voice assistance.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const CHAPTER_DATA = {
+      "en": [
+            {
+                  "id": 1,
+                  "title": "1. Welcome to GramSetu AI",
+                  "desc": "Multilingual toggle, weather forecast, and farmer greeting.",
+                  "start": 0.0,
+                  "end": 20.0,
+                  "text": "Welcome to GramSetu AI, Karnataka's voice-first bridge for smallholder farmers. Right on the dashboard, farmers can switch between Kannada, Hindi, and English with real-time local weather forecasts.",
+                  "mentor": "Zero-friction rural UI design: Multilingual switchers update all audio prompts and labels instantly."
+            },
+            {
+                  "id": 2,
+                  "title": "2. Audio-Visual Walkthrough",
+                  "desc": "Interactive multimodal 1-minute audio guide for rural farmers.",
+                  "start": 20.0,
+                  "end": 65.0,
+                  "text": "GramSetu features a dedicated one-minute Audio-Visual Walkthrough. Farmers can tap to hear spoken step-by-step guidance in their native language, explaining every service on the farm dashboard.",
+                  "mentor": "Multimodal accessibility: Bridges the adoption barrier for elder and illiterate farmers."
+            },
+            {
+                  "id": 3,
+                  "title": "3. Swar Setu",
+                  "desc": "Conversational AI voice assistant with Kannada speech recognition.",
+                  "start": 65.0,
+                  "end": 85.0,
+                  "text": "Swar Setu is our conversational AI voice assistant. Farmers simply speak queries in conversational Kannada, Hindi, or English. Our NLP pipeline transcribes speech, detects intent, and provides instant audio advice.",
+                  "mentor": "NLP Speech-to-Intent classification pipeline routes directly without manual nested menu navigation."
+            },
+            {
+                  "id": 4,
+                  "title": "4. Sarkar Setu",
+                  "desc": "6-step personalized subsidy wizard matching government schemes.",
+                  "start": 85.0,
+                  "end": 140.0,
+                  "text": "Sarkar Setu simplifies government schemes. Through a quick six-step questionnaire covering landholding, crops, and irrigation, our rule engine matches one hundred percent eligible welfare subsidies.",
+                  "mentor": "Algorithmic scheme filtering with automated pre-requisite document verification checklist."
+            },
+            {
+                  "id": 5,
+                  "title": "5. Scheme Approval & Documents",
+                  "desc": "PM-Kisan and Raitha Siri eligibility results with document checklist.",
+                  "start": 140.0,
+                  "end": 195.0,
+                  "text": "Eligible subsidies like PM-Kisan Samman Nidhi are displayed with pre-requisite document checklists, including Aadhaar, Bank Passbook, and Pahani, with direct portal links.",
+                  "mentor": "Automated document compliance guide reduces scheme rejection rates by over 80%."
+            },
+            {
+                  "id": 6,
+                  "title": "6. Harvest Rescue AI",
+                  "desc": "Sell now vs cold storage decision engine and village transport pooling.",
+                  "start": 195.0,
+                  "end": 235.0,
+                  "text": "Harvest Rescue AI protects farmers from distress selling. It calculates cold storage holding costs, transit fees, and predicted market returns, complete with village logistics pooling.",
+                  "mentor": "Optimization decision engine: Evaluates storage holding costs vs projected market appreciation."
+            },
+            {
+                  "id": 7,
+                  "title": "7. Bhavishya Setu",
+                  "desc": "15-day APMC mandi price forecasting and price curve comparisons.",
+                  "start": 235.0,
+                  "end": 265.0,
+                  "text": "Bhavishya Setu provides APMC mandi wholesale price intelligence with a fifteen-day predictive curve forecast and uncertainty bands to help farmers time their sales.",
+                  "mentor": "Predictive APMC mandi price modeling: 15-day forecasting with uncertainty bounds."
+            },
+            {
+                  "id": 8,
+                  "title": "8. Storage Connect",
+                  "desc": "Accredited cold storages discovery and live MT capacity reservation.",
+                  "start": 265.0,
+                  "end": 290.0,
+                  "text": "Storage Connect offers real-time discovery of accredited cold storages and warehouses across Karnataka, showing live capacity in metric tonnes and daily rental rates.",
+                  "mentor": "Direct APMC and private cold chain discovery saves up to 30% post-harvest spoilage loss."
+            },
+            {
+                  "id": 9,
+                  "title": "9. Green Mandi",
+                  "desc": "Direct farmer-to-buyer marketplace with zero middleman commission.",
+                  "start": 290.0,
+                  "end": 300.0,
+                  "text": "Green Mandi connects farmers directly with retail buyers and supermarkets at zero percent middleman commission, ensuring instant fair payments.",
+                  "mentor": "Market transparency: Eliminates 15-25% commission agent cuts through direct UPI settlement."
+            },
+            {
+                  "id": 10,
+                  "title": "10. Satya Ledger",
+                  "desc": "Section 65B compliant SHA-256 tamper-proof voice contracts.",
+                  "start": 300.0,
+                  "end": 310.0,
+                  "text": "Satya Ledger records tamper-proof digital voice agreements hashed with SHA-256 in compliance with Section 65B of the Indian IT Act 2000.",
+                  "mentor": "Section 65B Indian IT Act 2000 legal evidentiary audit trail with SHA-256 tamper-proof seals."
+            },
+            {
+                  "id": 11,
+                  "title": "11. Market Prices",
+                  "desc": "Live wholesale APMC mandi benchmark rates with percentage trends.",
+                  "start": 310.0,
+                  "end": 320.0,
+                  "text": "Market Prices provides direct APMC wholesale benchmark feeds for tomatoes, onions, and vegetables with daily price trend percentages.",
+                  "mentor": "Transparent pricing intelligence benchmarks wholesale mandi rates before negotiations."
+            },
+            {
+                  "id": 12,
+                  "title": "12. Kisan Card & Conclusion",
+                  "desc": "Government-verified digital Kisan Card with dynamic QR verification.",
+                  "start": 320.0,
+                  "end": 333.98,
+                  "text": "Every farmer receives a verified GramSetu Kisan Card with a dynamic QR code for instant identity, contract verification, and smallholder empowerment.",
+                  "mentor": "Comprehensive agritech ecosystem: Delivers measurable economic empowerment to rural farmers."
+            }
+      ],
+      "kn": [
+            {
+                  "id": 1,
+                  "title": "1. ಗ್ರಾಮಸೇತು AI ಗೆ ಸುಸ್ವಾಗತ",
+                  "desc": "ಬಹುಭಾಷಾ ಆಯ್ಕೆ, ಹವಾಮಾನ ಮುನ್ಸೂಚನೆ ಮತ್ತು ರೈತರ ಸ್ವಾಗತ.",
+                  "start": 0.0,
+                  "end": 20.0,
+                  "text": "ಗ್ರಾಮಸೇತು AI ಗೆ ಸುಸ್ವಾಗತ. ಇದು ಕರ್ನಾಟಕದ ಸಣ್ಣ ರೈತರಿಗಾಗಿ ರೂಪಿಸಲಾದ ಪ್ರಥಮ ಧ್ವನಿ ವೇದಿಕೆ. ಮುಖಪುಟದಲ್ಲಿ ಕನ್ನಡ, ಹಿಂದಿ ಮತ್ತು ಇಂಗ್ಲಿಷ್ ಭಾಷೆಗಳಲ್ಲಿ ಸ್ಥಳೀಯ ಹವಾಮಾನ ಮಾಹಿತಿ ಲಭ್ಯ.",
+                  "mentor": "ಕನ್ನಡ ಧ್ವನಿ-ಪ್ರಥಮ ವಿನ್ಯಾಸ: ಗ್ರಾಮೀಣ ರೈತರಿಗೆ ಶೂನ್ಯ ತೊಡಕಿನ ಸರಳ ಇಂಟರ್ಫೇಸ್."
+            },
+            {
+                  "id": 2,
+                  "title": "2. ಆಡಿಯೋ-ವೀಡಿಯೋ ಮಾರ್ಗದರ್ಶಿ",
+                  "desc": "ಗ್ರಾಮೀಣ ರೈತರಿಗಾಗಿ 1 ನಿಮಿಷದ ನೇರ ಧ್ವನಿ ಮಾರ್ಗದರ್ಶಿ.",
+                  "start": 20.0,
+                  "end": 65.0,
+                  "text": "ಅಕ್ಷರ ಜ್ಞಾನದ ಅಡೆತಡೆ ನಿವಾರಿಸಲು ಗ್ರಾಮಸೇತು ಒಂದು ನಿಮಿಷದ ಆಡಿಯೋ ಮಾರ್ಗದರ್ಶಿಯನ್ನು ಒದಗಿಸುತ್ತದೆ. ರೈತರು ತಮ್ಮದೇ ಭಾಷೆಯಲ್ಲಿ ಸರಳ ಧ್ವನಿ ವಿವರಣೆ ಕೇಳಿ ಕಲಿಯಬಹುದು.",
+                  "mentor": "ಬಹುಮಾದರಿ ಪ್ರವೇಶಿಸುವಿಕೆ: ಹಿರಿಯ ಮತ್ತು ಅನಕ್ಷರಸ್ಥ ರೈತರಿಗೆ ತಂತ್ರಜ್ಞಾನ ಸುಲಭ."
+            },
+            {
+                  "id": 3,
+                  "title": "3. ಸ್ವರ ಸೇತು - ಧ್ವನಿ ಸಹಾಯಕ",
+                  "desc": "ಕನ್ನಡ ಸಂಭಾಷಣೆ ಗುರುತಿಸುವ AI ಧ್ವನಿ ಸಹಾಯಕ.",
+                  "start": 65.0,
+                  "end": 85.0,
+                  "text": "ಸ್ವರ ಸೇತು ನಮ್ಮ AI ಧ್ವನಿ ಸಹಾಯಕ. ರೈತರು ಟೈಪ್ ಮಾಡುವ ಅಗತ್ಯವಿಲ್ಲ; ನೇರವಾಗಿ ಕನ್ನಡದಲ್ಲಿ ಮಾತನಾಡಿ ಮಾರುಕಟ್ಟೆ ದರ ಮತ್ತು ಕೃಷಿ ಸಲಹೆಗಳನ್ನು ಪಡೆಯಬಹುದು.",
+                  "mentor": "ಭಾಷಾ ಗುರುತಿಸುವಿಕೆ ಮತ್ತು ಎನ್‌ಎಲ್‌ಪಿ ಪೈಪ್‌ಲೈನ್ ಮೂಲಕ ನೇರ ಸಹಾಯ."
+            },
+            {
+                  "id": 4,
+                  "title": "4. ಸರ್ಕಾರ ಸೇತು - ಯೋಜನೆಗಳು",
+                  "desc": "ಸರ್ಕಾರಿ ಸಬ್ಸಿಡಿಗಳನ್ನು ಹುಡುಕುವ 6-ಹಂತಗಳ ಸುಲಭ ಮಾಂತ್ರಿಕ.",
+                  "start": 85.0,
+                  "end": 140.0,
+                  "text": "ಸರ್ಕಾರ ಸೇತು ಸರ್ಕಾರದ ಯೋಜನೆಗಳನ್ನು ಸುಲಭಗೊಳಿಸುತ್ತದೆ. ಜಮೀನು ಮತ್ತು ಬೆಳೆ ಆಧಾರಿತ ಆರು ಸರಳ ಪ್ರಶ್ನೆಗಳ ಮೂಲಕ ಅರ್ಹ ಸಬ್ಸಿಡಿಗಳನ್ನು ನಿಖರವಾಗಿ ಗುರುತಿಸುತ್ತದೆ.",
+                  "mentor": "ಸ್ವಯಂಚಾಲಿತ ಅಲ್ಗಾರಿದಮ್ ಮೂಲಕ ಯೋಜನೆ ಮತ್ತು ದಾಖಲೆಗಳ ಪರಿಶೀಲನೆ."
+            },
+            {
+                  "id": 5,
+                  "title": "5. ಯೋಜನೆ ಮಂಜೂರಾತಿ & ದಾಖಲೆಗಳು",
+                  "desc": "ಪಿಎಂ-ಕಿಸಾನ್ ಮತ್ತು ರೈತ ಸಿರಿ ದಾಖಲೆಗಳ ಪಟ್ಟಿ.",
+                  "start": 140.0,
+                  "end": 195.0,
+                  "text": "ಪಿಎಂ-ಕಿಸಾನ್ ಮುಂತಾದ ಯೋಜನೆಗಳಿಗೆ ಅಗತ್ಯವಿರುವ ಆಧಾರ್ ಕಾರ್ಡ್, ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್ ಮತ್ತು ಪಹಣಿ ದಾಖಲೆಗಳ ಮಾರ್ಗದರ್ಶನ ನೀಡಲಾಗುತ್ತದೆ.",
+                  "mentor": "ದಾಖಲೆ ಮಾರ್ಗದರ್ಶಿ ಯೋಜನೆ ತಿರಸ್ಕಾರ ಪ್ರಮಾಣವನ್ನು 80% ಕಡಿಮೆ ಮಾಡುತ್ತದೆ."
+            },
+            {
+                  "id": 6,
+                  "title": "6. ಹಾರ್ವೆಸ್ಟ್ ರೆಸ್ಕ್ಯೂ AI",
+                  "desc": "ಕೊಯ್ಲು ಮಾರಾಟ, ಶೈತ್ಯಾಗಾರ ಮತ್ತು ಗ್ರಾಮ ಸಾರಿಗೆ ಪೂಲಿಂಗ್.",
+                  "start": 195.0,
+                  "end": 235.0,
+                  "text": "ಕೊಯ್ಲು ರಕ್ಷಣೆ AI ಬೆಳೆಗಳನ್ನು ತಕ್ಷಣ ಮಾರಾಟ ಮಾಡಬೇಕೇ ಅಥವಾ ಶೈತ್ಯಾಗಾರದಲ್ಲಿ ಸಂಗ್ರಹಿಸಬೇಕೇ ಎಂದು ನಿವ್ವಳ ಲಾಭ ಹೋಲಿಸಿ ಸಲಹೆ ನೀಡುತ್ತದೆ.",
+                  "mentor": "ನಿವ್ವಳ ಲಾಭ ನಿರ್ಧಾರ ಎಂಜಿನ್: ಶೇಖರಣಾ ವೆಚ್ಚ ಮತ್ತು ಬೆಲೆ ಏರಿಕೆಯ ಹೋಲಿಕೆ."
+            },
+            {
+                  "id": 7,
+                  "title": "7. ಭವಿಷ್ಯ ಸೇತು - ಬೆಲೆ ಮುನ್ಸೂಚನೆ",
+                  "desc": "15-ದಿನಗಳ ಎಪಿಎಂಸಿ ಮಾರುಕಟ್ಟೆ ದರ ಮುನ್ಸೂಚನೆ ಮತ್ತು ಗ್ರಾಫ್.",
+                  "start": 235.0,
+                  "end": 265.0,
+                  "text": "ಭವಿಷ್ಯ ಸೇತು ಎಪಿಎಂಸಿ ಮಾರುಕಟ್ಟೆ ದರಗಳು ಮತ್ತು ಮುಂದಿನ ಹದಿನೈದು ದಿನಗಳ ಬೆಲೆ ಮುನ್ಸೂಚನೆಯನ್ನು ಗ್ರಾಫ್ ಮೂಲಕ ತೋರಿಸುತ್ತದೆ.",
+                  "mentor": "ಹೋಲ್ಟ್-ವಿಂಟರ್ಸ್ ಮೆಷಿನ್ ಲರ್ನಿಂಗ್: 95% ವಿಶ್ವಾಸಾರ್ಹ ಬೆಲೆ ಮುನ್ಸೂಚನೆ."
+            },
+            {
+                  "id": 8,
+                  "title": "8. ಸ್ಟೋರೇಜ್ ಕನೆಕ್ಟ್ (ಶೈತ್ಯಾಗಾರ)",
+                  "desc": "ಧೃಢೀಕೃತ ಕೋಲ್ಡ್ ಸ್ಟೋರೇಜ್ ಹುಡುಕಾಟ ಮತ್ತು ಲೈವ್ ಜಾಗ ಕಾಯ್ದಿರಿಸುವಿಕೆ.",
+                  "start": 265.0,
+                  "end": 290.0,
+                  "text": "ಸ್ಟೋರೇಜ್ ಕನೆಕ್ಟ್ ಕರ್ನಾಟಕದ ಶೀತಲ ಸಂಗ್ರಹಾಗಾರಗಳು ಮತ್ತು ಗೋದಾಮುಗಳಲ್ಲಿ ಲಭ್ಯವಿರುವ ಸಾಮರ್ಥ್ಯ ಮತ್ತು ಬಾಡಿಗೆ ದರವನ್ನು ತೋರಿಸಿ ಜಾಗ ಕಾಯ್ದಿರಿಸಲು ನೆರವಾಗುತ್ತದೆ.",
+                  "mentor": "ಲೈವ್ ಕೋಲ್ಡ್ ಚೈನ್ ಕಾಯ್ದಿರಿಸುವಿಕೆ ಮೂಲಕ 30% ಬೆಳೆ ಹಾಳಾಗುವುದನ್ನು ತಡೆಯುತ್ತದೆ."
+            },
+            {
+                  "id": 9,
+                  "title": "9. ಗ್ರೀನ್ ಮಂಡಿ (ಹಸಿರು ಮಂಡಿ)",
+                  "desc": "0% ಕಮಿಷನ್ ನೇರ ರೈತ-ಖರೀದಿದಾರ ಸಗಟು ಮಾರುಕಟ್ಟೆ.",
+                  "start": 290.0,
+                  "end": 300.0,
+                  "text": "ಹಸಿರು ಮಂಡಿ ಮಧ್ಯವರ್ತಿಗಳಿಲ್ಲದ ಶೂನ್ಯ ಕಮಿಷನ್ ನೇರ ಮಾರುಕಟ್ಟೆಯಾಗಿದ್ದು, ರೈತರು ಖರೀದಿದಾರರೊಂದಿಗೆ ನೇರ ವ್ಯಾಪಾರ ನಡೆಸಬಹುದು.",
+                  "mentor": "ಮಾರುಕಟ್ಟೆ ಪಾರದರ್ಶಕತೆ: ಮಧ್ಯವರ್ತಿ ಕಮಿಷನ್ ಉಳಿಸಿ ನೇರ ಯುಪಿಐ ಪಾವತಿ."
+            },
+            {
+                  "id": 10,
+                  "title": "10. ಸತ್ಯ ಲೆಡ್ಜರ್ (ಒಪ್ಪಂದಗಳು)",
+                  "desc": "ಫಿಂಗರ್‌ಪ್ರಿಂಟ್ ಬಯೋಮೆಟ್ರಿಕ್ ಮತ್ತು ಧ್ವನಿ ಆಧಾರಿತ ಕಾನೂನು ಒಪ್ಪಂದ.",
+                  "start": 300.0,
+                  "end": 310.0,
+                  "text": "ಸತ್ಯ ಲೆಡ್ಜರ್ ಭಾರತೀಯ ಐಟಿ ಕಾಯ್ದೆ ಸೆಕ್ಷನ್ 65ಬಿ ಅನ್ವಯ ಧ್ವನಿ ಒಪ್ಪಂದಗಳನ್ನು SHA-256 ಹ್ಯಾಶ್ ಮೂಲಕ ಸುರಕ್ಷಿತಗೊಳಿಸುತ್ತದೆ.",
+                  "mentor": "ಭಾರತೀಯ ಐಟಿ ಕಾಯ್ದೆ ಕಲಂ 65B ಅನ್ವಯ ನ್ಯಾಯಾಲಯದಲ್ಲಿ ಮಾನ್ಯವಾದ ಡಿಜಿಟಲ್ ಪುರಾವೆ."
+            },
+            {
+                  "id": 11,
+                  "title": "11. ನೇರ ಮಾರುಕಟ್ಟೆ ಬೆಲೆಗಳು",
+                  "desc": "ಕರ್ನಾಟಕದ 8 ಪ್ರಮುಖ ಎಪಿಎಂಸಿ ಮಂಡಿಗಳ ಲೈವ್ ದರಗಳು.",
+                  "start": 310.0,
+                  "end": 320.0,
+                  "text": "ನೇರ ಮಾರುಕಟ್ಟೆ ಬೆಲೆಗಳು ಎಪಿಎಂಸಿ ತರಕಾರಿ ಸಗಟು ದರಗಳು ಮತ್ತು ಬೆಲೆ ಏರಿಳಿತವನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಪ್ರದರ್ಶಿಸುತ್ತದೆ.",
+                  "mentor": "ಬೆಂಗಳೂರು ಮತ್ತು ಹುಬ್ಬಳ್ಳಿ ಮಾರುಕಟ್ಟೆಗಳ ನೇರ ದರ ಹೋಲಿಕೆ."
+            },
+            {
+                  "id": 12,
+                  "title": "12. ಕಿಸಾನ್ ಕಾರ್ಡ್ & ಮುಕ್ತಾಯ",
+                  "desc": "ಕ್ಯೂಆರ್ ಕೋಡ್ ಸಹಿತ ಡಿಜಿಟಲ್ ಗುರುತಿನ ಚೀಟಿ ಮತ್ತು ಪ್ರಮಾಣಪತ್ರ.",
+                  "start": 320.0,
+                  "end": 333.98,
+                  "text": "ಪ್ರತಿಯೊಬ್ಬ ರೈತರಿಗೂ ಕ್ಯೂಆರ್ ಕೋಡ್ ಒಳಗೊಂಡ ಸುರಕ್ಷಿತ ಡಿಜಿಟಲ್ ಕಿಸಾನ್ ಕಾರ್ಡ್ ಮತ್ತು ಗುರುತಿನ ದೃಢೀಕರಣ ದೊರೆಯುತ್ತದೆ.",
+                  "mentor": "ಕರ್ನಾಟಕದ ರೈತರಿಗಾಗಿ ಸಂಪೂರ್ಣ ₹0 ವೆಚ್ಚದ ಡಿಜಿಟಲ್ ಕೃಷಿ ವೇದಿಕೆ."
+            }
+      ],
+      "hi": [
+            {
+                  "id": 1,
+                  "title": "1. ग्रामसेतु AI में स्वागत",
+                  "desc": "बहुभाषी विकल्प, मौसम और किसान अभिवादन।",
+                  "start": 0.0,
+                  "end": 20.0,
+                  "text": "ग्रामसेतु AI में आपका स्वागत है। यह छोटे किसानों के लिए बनाया गया पहला बहुभाषी वॉइस प्लेटफॉर्म है। होम स्क्रीन पर किसान कन्नड़, हिंदी और अंग्रेजी में मौसम देख सकते हैं।",
+                  "mentor": "Zero-friction rural UI design: Multilingual switchers update all audio prompts and labels instantly."
+            },
+            {
+                  "id": 2,
+                  "title": "2. ऑडियो-वीडियो गाइड",
+                  "desc": "ग्रामीण किसानों के लिए 1 मिनट का ऑडियो गाइड।",
+                  "start": 20.0,
+                  "end": 65.0,
+                  "text": "ग्रामसेतु में एक मिनट का ऑडियो-विजुअल वॉकथ्रू शामिल है। किसान अपनी भाषा में स्पष्ट वॉयस गाइड सुनकर ऐप की सभी सुविधाओं को आसानी से समझ सकते हैं।",
+                  "mentor": "Multimodal accessibility: Bridges the adoption barrier for elder and illiterate farmers."
+            },
+            {
+                  "id": 3,
+                  "title": "3. स्वर सेतु - वॉइस AI",
+                  "desc": "कन्नड़, हिंदी और अंग्रेजी वॉइस असिस्टेंट।",
+                  "start": 65.0,
+                  "end": 85.0,
+                  "text": "स्वर सेतु हमारा AI वॉयस असिस्टेंट है। किसान बोलकर अपनी भाषा में सवाल पूछ सकते हैं। हमारा सिस्टम आवाज पहचानकर तुरंत सटीक ऑडियो जवाब देता है।",
+                  "mentor": "NLP Speech-to-Intent classification pipeline routes directly without manual nested menu navigation."
+            },
+            {
+                  "id": 4,
+                  "title": "4. सरकार सेतु - योजनाएं",
+                  "desc": "सरकारी योजनाओं और सब्सिडी के लिए 6-चरणीय विज़ार्ड।",
+                  "start": 85.0,
+                  "end": 140.0,
+                  "text": "सरकार सेतु सरकारी योजनाओं को आसान बनाता है। जमीन और फसल से जुड़े छह सरल सवालों के जरिए किसान के लिए पात्र सब्सिडी तुरंत खोजी जाती हैं।",
+                  "mentor": "Algorithmic scheme filtering with automated pre-requisite document verification checklist."
+            },
+            {
+                  "id": 5,
+                  "title": "5. योजना अनुमोदन और दस्तावेज",
+                  "desc": "पीएम-किसान और रायथा सिरी दस्तावेज चेकलिस्ट।",
+                  "start": 140.0,
+                  "end": 195.0,
+                  "text": "पीएम-किसान और अन्य योजनाओं के लिए आवश्यक दस्तावेज जैसे आधार कार्ड, बैंक पासबुक और खतौनी की पूरी जानकारी दी जाती है।",
+                  "mentor": "Automated document compliance guide reduces scheme rejection rates by over 80%."
+            },
+            {
+                  "id": 6,
+                  "title": "6. हार्वेस्ट रेस्क्यू AI",
+                  "desc": "स्मार्ट फसल बिक्री और ग्रामीण ट्रांसपोर्ट पूलिंग।",
+                  "start": 195.0,
+                  "end": 235.0,
+                  "text": "हार्वेस्ट रेस्क्यू AI किसानों को संकट बिक्री से बचाता है। यह कोल्ड स्टोरेज में रखने या तुरंत बेचने पर होने वाले शुद्ध मुनाफे की तुलना करता है।",
+                  "mentor": "Optimization decision engine: Evaluates storage holding costs vs projected market appreciation."
+            },
+            {
+                  "id": 7,
+                  "title": "7. भविष्य सेतु - मंडी पूर्वानुमान",
+                  "desc": "15-दिवसीय एपीएमसी मंडी मूल्य पूर्वानुमान और तुलना।",
+                  "start": 235.0,
+                  "end": 265.0,
+                  "text": "भविष्य सेतु एपीएमसी मंडी भाव और अगले पंद्रह दिनों के मूल्य पूर्वानुमान का विश्लेषण पेश करता है, ताकि किसान सही समय पर बेच सकें।",
+                  "mentor": "Predictive APMC mandi price modeling: 15-day forecasting with uncertainty bounds."
+            },
+            {
+                  "id": 8,
+                  "title": "8. स्टोरेज कनेक्ट",
+                  "desc": "प्रमाणित कोल्ड स्टोरेज खोज और रीयल-टाइम बुकिंग।",
+                  "start": 265.0,
+                  "end": 290.0,
+                  "text": "स्टोरेज कनेक्ट कर्नाटक के मान्यता प्राप्त कोल्ड स्टोरेज और गोदामों में उपलब्ध क्षमता और दैनिक किराया दिखाता है जहां जगह बुक की जा सकती है।",
+                  "mentor": "Direct APMC and private cold chain discovery saves up to 30% post-harvest spoilage loss."
+            },
+            {
+                  "id": 9,
+                  "title": "9. ग्रीन मंडी",
+                  "desc": "0% बिचौलिया कटौती सीधे खुदरा व्यापारियों को बिक्री।",
+                  "start": 290.0,
+                  "end": 300.0,
+                  "text": "ग्रीन मंडी बिना किसी बिचौलिए कमीशन के किसानों को सीधे खुदरा व्यापारियों और खरीदारों से जोड़ती है।",
+                  "mentor": "Market transparency: Eliminates 15-25% commission agent cuts through direct UPI settlement."
+            },
+            {
+                  "id": 10,
+                  "title": "10. सत्य लेजर",
+                  "desc": "बायोमेट्रिक फिंगरप्रिंट और कानूनी वॉइस अनुबंध।",
+                  "start": 300.0,
+                  "end": 310.0,
+                  "text": "सत्य लेजर भारतीय आईटी अधिनियम धारा 65बी के तहत डिजिटल वॉयस समझौतों को SHA-256 हैश से सुरक्षित बनाता है।",
+                  "mentor": "Section 65B Indian IT Act 2000 legal evidentiary audit trail with SHA-256 tamper-proof seals."
+            },
+            {
+                  "id": 11,
+                  "title": "11. मंडी भाव",
+                  "desc": "कर्नाटक की 8 प्रमुख मंडियों के लाइव भाव।",
+                  "start": 310.0,
+                  "end": 320.0,
+                  "text": "मार्केट प्राइसेज किसानों को दैनिक थोक मंडी भाव और मूल्य रुझान की पारदर्शी जानकारी देता है।",
+                  "mentor": "Transparent pricing intelligence benchmarks wholesale mandi rates before negotiations."
+            },
+            {
+                  "id": 12,
+                  "title": "12. किसान कार्ड और निष्कर्ष",
+                  "desc": "डिजिटल किसान पहचान पत्र और क्यूआर सत्यापन।",
+                  "start": 320.0,
+                  "end": 333.98,
+                  "text": "प्रत्येक किसान को डायनेमिक क्यूआर कोड युक्त प्रमाणित ग्रामसेतु किसान कार्ड मिलता है जो डिजिटल पहचान सुनिश्चित करता है।",
+                  "mentor": "Comprehensive agritech ecosystem: Delivers measurable economic empowerment to rural farmers."
+            }
+      ]
+};
+
+    const MEDIA_SOURCES = {
+      en: { video: "/tutorials/gramsetu_english.mp4", vtt: "/tutorials/gramsetu_english.vtt", name: "English", filename: "GramSetu_AI_Tutorial_English.mp4" },
+      kn: { video: "/tutorials/gramsetu_kannada.mp4", vtt: "/tutorials/gramsetu_kannada.vtt", name: "Kannada", filename: "GramSetu_AI_Tutorial_Kannada.mp4" },
+      hi: { video: "/tutorials/gramsetu_hindi.mp4", vtt: "/tutorials/gramsetu_hindi.vtt", name: "Hindi", filename: "GramSetu_AI_Tutorial_Hindi.mp4" }
+    };
+
+    let currentLang = 'en';
+    let currentChapterIndex = 0;
+    let subtitlesEnabled = true;
+
+    const mainVideo = document.getElementById('mainVideo');
+    const videoSource = document.getElementById('videoSource');
+    const videoTrack = document.getElementById('videoTrack');
+    const playOverlay = document.getElementById('playOverlay');
+    const btnPlay = document.getElementById('btnPlay');
+    const btnPrev = document.getElementById('btnPrev');
+    const btnNext = document.getElementById('btnNext');
+    const btnReplay = document.getElementById('btnReplay');
+    const btnMute = document.getElementById('btnMute');
+    const volumeSlider = document.getElementById('volumeSlider');
+    const speedSelect = document.getElementById('speedSelect');
+    const btnCC = document.getElementById('btnCC');
+    const btnFullscreen = document.getElementById('btnFullscreen');
+    const progressBar = document.getElementById('progressBar');
+    const progressFill = document.getElementById('progressFill');
+    const timeDisplay = document.getElementById('timeDisplay');
+    const hudChapter = document.getElementById('hudChapter');
+    const hudTime = document.getElementById('hudTime');
+    const subPrimary = document.getElementById('subPrimary');
+    const subSecondary = document.getElementById('subSecondary');
+    const langSelect = document.getElementById('langSelect');
+    const downloadBtn = document.getElementById('downloadBtn');
+    const chapterItems = document.querySelectorAll('.chapter-item');
+    const mentorPanelText = document.getElementById('mentorPanelText');
+
+    function formatTime(sec) {
+      if (isNaN(sec) || sec < 0) return "00:00";
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60);
+      return `${m < 10 ? '0' : ''}${m}:${s < 10 ? '0' : ''}${s}`;
+    }
+
+    function updateLanguage(newLang) {
+      const currentTime = mainVideo.currentTime || 0;
+      const oldTotal = mainVideo.duration || 1;
+      const ratio = currentTime / oldTotal;
+
+      currentLang = newLang;
+      const media = MEDIA_SOURCES[newLang];
+      
+      videoSource.src = media.video;
+      videoTrack.src = media.vtt;
+      downloadBtn.href = media.video;
+      downloadBtn.download = media.filename;
+
+      // Update chapter sidebar timestamps for the active language
+      const chapters = CHAPTER_DATA[newLang];
+      const chaptersHeading = document.getElementById('chaptersHeading');
+      if (chaptersHeading) {
+        chaptersHeading.textContent = newLang === 'kn' ? 'ವೀಡಿಯೋ ಅಧ್ಯಾಯಗಳು (12 ವಿಭಾಗಗಳು)' : (newLang === 'hi' ? 'वीडियो अध्याय (12 भाग)' : 'Tutorial Chapters (12 Modules)');
+      }
+      const mentorHeading = document.getElementById('mentorPanelHeading');
+      if (mentorHeading) {
+        mentorHeading.textContent = newLang === 'kn' ? '💡 ತಾಂತ್ರಿಕ ಮುಖ್ಯಾಂಶಗಳು' : (newLang === 'hi' ? '💡 मुख्य तकनीकी बिंदु' : '💡 Mentor Technical Takeaway');
+      }
+      if (downloadBtn) {
+        downloadBtn.textContent = newLang === 'kn' ? '⬇️ ಆಫ್‌ಲೈನ್ ವಿಡಿಯೋ ಡೌನ್‌ಲೋಡ್' : (newLang === 'hi' ? '⬇️ ऑफलाइन वीडियो डाउनलोड' : '⬇️ Download 1080p MP4');
+      }
+      if (langSelect) {
+        langSelect.value = newLang;
+      }
+      try {
+        localStorage.setItem('preferred_language', newLang);
+        localStorage.setItem('@gramsetu_language', newLang);
+      } catch (e) {}
+
+      chapterItems.forEach((item, idx) => {
+        const ch = chapters[idx];
+        const timeEl = item.querySelector('.chapter-time');
+        const titleEl = item.querySelector('.chapter-title');
+        const descEl = item.querySelector('.chapter-desc');
+        if (timeEl && ch) {
+          timeEl.textContent = formatTime(ch.start);
+        }
+        if (titleEl && ch && ch.title) {
+          titleEl.textContent = ch.title;
+        }
+        if (descEl && ch && ch.desc) {
+          descEl.textContent = ch.desc;
+        }
+      });
+
+      const activeCh = chapters[currentChapterIndex] || chapters[0];
+      if (activeCh) {
+        hudChapter.textContent = activeCh.title;
+        subPrimary.textContent = activeCh.text;
+        const counterpartLang = newLang === 'en' ? 'kn' : 'en';
+        const counterpartCh = (CHAPTER_DATA[counterpartLang] && CHAPTER_DATA[counterpartLang][currentChapterIndex]) ? CHAPTER_DATA[counterpartLang][currentChapterIndex] : null;
+        if (counterpartCh) {
+          subSecondary.textContent = counterpartCh.text;
+        }
+        if (mentorPanelText) {
+          mentorPanelText.textContent = activeCh.mentor;
+        }
+      }
+
+      mainVideo.load();
+      mainVideo.onloadedmetadata = () => {
+        if (!isNaN(ratio) && ratio > 0) {
+          mainVideo.currentTime = ratio * mainVideo.duration;
+        }
+        mainVideo.play().then(() => {
+          updatePlayState(true);
+        }).catch(err => {
+          console.warn("Autoplay note:", err);
+        });
+      };
+    }
+
+    function updatePlayState(isPlaying) {
+      if (isPlaying) {
+        btnPlay.textContent = currentLang === 'kn' ? '⏸ ವಿರಾಮ' : (currentLang === 'hi' ? '⏸ रोकें' : '⏸ Pause');
+        playOverlay.style.display = 'none';
+      } else {
+        btnPlay.textContent = currentLang === 'kn' ? '▶ ವೀಡಿಯೋ ಪ್ಲೇ ಮಾಡಿ' : (currentLang === 'hi' ? '▶ ट्यूटोरियल चलाएं' : '▶ Play Tutorial');
+        playOverlay.style.display = 'flex';
+      }
+    }
+
+    function togglePlay() {
+      if (mainVideo.paused || mainVideo.ended) {
+        mainVideo.play().then(() => {
+          updatePlayState(true);
+        }).catch(err => {
+          console.error("Playback error:", err);
+        });
+      } else {
+        mainVideo.pause();
+        updatePlayState(false);
+      }
+    }
+
+    function seekToChapter(index) {
+      const chapters = CHAPTER_DATA[currentLang];
+      if (index >= 0 && index < chapters.length) {
+        currentChapterIndex = index;
+        mainVideo.currentTime = chapters[index].start + 0.1;
+        if (mainVideo.paused) {
+          mainVideo.play().then(() => updatePlayState(true));
+        }
+      }
+    }
+
+    // Event Listeners
+    playOverlay.addEventListener('click', togglePlay);
+    btnPlay.addEventListener('click', togglePlay);
+    mainVideo.addEventListener('click', togglePlay);
+
+    btnPrev.addEventListener('click', () => {
+      if (currentChapterIndex > 0) {
+        seekToChapter(currentChapterIndex - 1);
+      } else {
+        mainVideo.currentTime = 0;
+      }
+    });
+
+    btnNext.addEventListener('click', () => {
+      const chapters = CHAPTER_DATA[currentLang];
+      if (currentChapterIndex < chapters.length - 1) {
+        seekToChapter(currentChapterIndex + 1);
+      }
+    });
+
+    btnReplay.addEventListener('click', () => {
+      seekToChapter(0);
+    });
+
+    btnMute.addEventListener('click', () => {
+      mainVideo.muted = !mainVideo.muted;
+      btnMute.textContent = mainVideo.muted ? '🔇' : '🔊';
+      volumeSlider.value = mainVideo.muted ? 0 : mainVideo.volume;
+    });
+
+    volumeSlider.addEventListener('input', (e) => {
+      const val = parseFloat(e.target.value);
+      mainVideo.volume = val;
+      mainVideo.muted = (val === 0);
+      btnMute.textContent = val === 0 ? '🔇' : '🔊';
+    });
+
+    speedSelect.addEventListener('change', (e) => {
+      mainVideo.playbackRate = parseFloat(e.target.value);
+    });
+
+    btnCC.addEventListener('click', () => {
+      subtitlesEnabled = !subtitlesEnabled;
+      btnCC.textContent = subtitlesEnabled ? 'CC On' : 'CC Off';
+      btnCC.style.background = subtitlesEnabled ? '#166534' : '#475569';
+      document.querySelector('.subtitles-bar').style.display = subtitlesEnabled ? 'flex' : 'none';
+    });
+
+    btnFullscreen.addEventListener('click', () => {
+      const stage = document.getElementById('stageContainer');
+      if (!document.fullscreenElement) {
+        if (stage.requestFullscreen) stage.requestFullscreen();
+        else if (stage.webkitRequestFullscreen) stage.webkitRequestFullscreen();
+      } else {
+        if (document.exitFullscreen) document.exitFullscreen();
+      }
+    });
+
+    progressBar.addEventListener('click', (e) => {
+      const rect = progressBar.getBoundingClientRect();
+      const pos = (e.clientX - rect.left) / rect.width;
+      if (!isNaN(mainVideo.duration)) {
+        mainVideo.currentTime = pos * mainVideo.duration;
+      }
+    });
+
+    langSelect.addEventListener('change', (e) => {
+      updateLanguage(e.target.value);
+    });
+
+    chapterItems.forEach(item => {
+      item.addEventListener('click', () => {
+        const idx = parseInt(item.getAttribute('data-index'), 10);
+        seekToChapter(idx);
+      });
+    });
+
+    // Time update loop
+    mainVideo.addEventListener('timeupdate', () => {
+      const cur = mainVideo.currentTime || 0;
+      const dur = mainVideo.duration || 1;
+
+      // Progress bar & Time display
+      const pct = (cur / dur) * 100;
+      progressFill.style.width = pct + '%';
+      timeDisplay.textContent = `${formatTime(cur)} / ${formatTime(dur)}`;
+      hudTime.textContent = `${formatTime(cur)} / ${formatTime(dur)}`;
+
+      // Active Chapter Detection
+      const chapters = CHAPTER_DATA[currentLang];
+      let activeIdx = 0;
+      for (let i = 0; i < chapters.length; i++) {
+        if (cur >= chapters[i].start) {
+          activeIdx = i;
+        }
+      }
+
+      if (activeIdx !== currentChapterIndex) {
+        currentChapterIndex = activeIdx;
+      }
+
+      chapterItems.forEach((item, i) => {
+        if (i === activeIdx) item.classList.add('active');
+        else item.classList.remove('active');
+      });
+
+      const currentCh = chapters[activeIdx];
+      if (currentCh) {
+        hudChapter.textContent = currentCh.title;
+        subPrimary.textContent = currentCh.text;
+        
+        // Show English or Kannada subtitle counterpart
+        const counterpartLang = currentLang === 'en' ? 'kn' : 'en';
+        const counterpartCh = CHAPTER_DATA[counterpartLang][activeIdx];
+        if (counterpartCh) {
+          subSecondary.textContent = counterpartCh.text;
+        }
+        
+        mentorPanelText.textContent = currentCh.mentor;
+      }
+    });
+
+    mainVideo.addEventListener('play', () => updatePlayState(true));
+    mainVideo.addEventListener('pause', () => updatePlayState(false));
+    mainVideo.addEventListener('ended', () => updatePlayState(false));
+
+    // Initialize with query param or localStorage
+    const urlParams = new URLSearchParams(window.location.search);
+    const paramLang = urlParams.get('lang');
+    let initLang = 'kn';
+    if (paramLang && (paramLang === 'kn' || paramLang === 'hi' || paramLang === 'en')) {
+      initLang = paramLang;
+    } else {
+      const stored = localStorage.getItem('preferred_language') || localStorage.getItem('@gramsetu_language');
+      if (stored === 'en-IN' || stored === 'en') initLang = 'en';
+      else if (stored === 'hi-IN' || stored === 'hi') initLang = 'hi';
+      else initLang = 'kn';
+    }
+    updateLanguage(initLang);
+  </script>
+</body>
+</html>

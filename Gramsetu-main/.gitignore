@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+mobile/node_modules/
+
+# Expo / React Native Web
+.expo/
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+mobile/expo-env.d.ts
+
+# Python environment and bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.env
+
+# Media / Uploaded contract files
+backend/uploads/*
+backend/data/contracts/*
+!backend/uploads/.gitkeep
+!backend/data/contracts/.gitkeep
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# Archives
+*.zip

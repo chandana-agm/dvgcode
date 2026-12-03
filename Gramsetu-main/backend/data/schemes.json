@@ -1,0 +1,1192 @@
+[
+  {
+    "id": "PM_KISAN",
+    "name": "PM-KISAN",
+    "full_name": "Pradhan Mantri Kisan Samman Nidhi",
+    "level": "Central",
+    "benefit": "₹6,000/year direct cash transfer in 3 installments",
+    "eligibility": {
+      "land_max_acres": 9999,
+      "gender": "any",
+      "categories": [
+        "small",
+        "marginal",
+        "large"
+      ],
+      "crops": [
+        "any"
+      ]
+    },
+    "documents": [
+      "Aadhaar",
+      "Bank Passbook",
+      "Land Records (RTC)"
+    ],
+    "portal_url": "https://pmkisan.gov.in",
+    "apply_url": "https://pmkisan.gov.in/RegistrationFormupdated.aspx",
+    "description": "All farmer families owning cultivable land are eligible. ₹2,000 is transferred every 4 months directly to bank account.",
+    "icon": "💰",
+    "tags": [
+      "income support",
+      "direct benefit",
+      "all farmers"
+    ],
+    "name_kn": "ಪಿಎಂ-ಕಿಸಾನ್ ಸಮ್ಮಾನ್ ನಿಧಿ",
+    "name_hi": "प्रधानमंत्री किसान सम्मान निधि",
+    "benefit_kn": "ವರ್ಷಕ್ಕೆ ₹6,000 ನೇರ ನಗದು ವರ್ಗಾವಣೆ (3 ಕಂತುಗಳಲ್ಲಿ ತಲಾ ₹2,000)",
+    "benefit_hi": "प्रति वर्ष ₹6,000 प्रत्यक्ष नकद लाभ (3 किस्तों में ₹2,000)",
+    "department": "Ministry of Agriculture & Farmers Welfare, GoI",
+    "official_portal": "https://pmkisan.gov.in",
+    "verified_date": "2026-11-15",
+    "required_docs": [
+      "Aadhaar Card",
+      "Bank Passbook (Aadhaar Seeded)",
+      "Bhoomi RTC Pahani"
+    ],
+    "docs_kn": [
+      "ಆಧಾರ್ ಕಾರ್ಡ್",
+      "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+      "ಭೂಮಿ ಆರ್.ಟಿ.ಸಿ ಪಹಣಿ"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "बैंक पासबुक",
+      "भूमि खतौनी / आरटीसी"
+    ],
+    "why_recommended_en": "You own agricultural land and are eligible for direct annual income support of ₹6,000 directly into your bank account.",
+    "why_recommended_kn": "ನೀವು ಕೃಷಿ ಭೂಮಿ ಹೊಂದಿದ್ದು, ವರ್ಷಕ್ಕೆ ₹6,000 ನೇರ ನಗದು ಸಹಾಯಧನ ಪಡೆಯಲು ಅಧಿಕೃತವಾಗಿ ಅರ್ಹರಾಗಿದ್ದೀರಿ.",
+    "why_recommended_hi": "आप कृषि भूमि के मालिक हैं और ₹6,000 वार्षिक प्रत्यक्ष आय सहायता पाने के योग्य हैं।"
+  },
+  {
+    "id": "PMFBY",
+    "name": "PM Fasal Bima Yojana",
+    "full_name": "Pradhan Mantri Fasal Bima Yojana",
+    "level": "Central",
+    "benefit": "Crop insurance — up to ₹2 lakh coverage for crop loss",
+    "eligibility": {
+      "land_max_acres": 9999,
+      "gender": "any",
+      "categories": [
+        "small",
+        "marginal",
+        "large"
+      ],
+      "crops": [
+        "tomato",
+        "onion",
+        "potato",
+        "rice",
+        "wheat",
+        "cotton",
+        "maize"
+      ]
+    },
+    "documents": [
+      "Aadhaar",
+      "Bank Account",
+      "Land Records",
+      "Sowing Certificate"
+    ],
+    "portal_url": "https://pmfby.gov.in",
+    "apply_url": "https://pmfby.gov.in/selfRegistration",
+    "description": "Protects farmers against crop loss due to natural calamities, pests and diseases. Premium is just 2% for Kharif crops.",
+    "icon": "🛡️",
+    "tags": [
+      "insurance",
+      "crop protection",
+      "natural disaster"
+    ],
+    "name_kn": "ಪಿಎಂ ಫಸಲ್ ಬಿಮಾ ಯೋಜನೆ (ಬೆಳೆ ವಿಮೆ)",
+    "name_hi": "प्रधानमंत्री फसल बीमा योजना",
+    "benefit_kn": "ಬೆಳೆ ನಷ್ಟಕ್ಕೆ ₹2 ಲಕ್ಷದವರೆಗೆ ವಿಮಾ ಪರಿಹಾರ ರಕ್ಷಣೆ",
+    "benefit_hi": "फसल क्षति पर ₹2 लाख तक का फसल बीमा सुरक्षा कवच",
+    "department": "Department of Agriculture, Cooperation & Farmers Welfare, GoI",
+    "official_portal": "https://pmfby.gov.in",
+    "verified_date": "2026-11-10",
+    "required_docs": [
+      "Aadhaar Card",
+      "Bank Passbook",
+      "Bhoomi Land Records (RTC)",
+      "Sowing Certificate"
+    ],
+    "docs_kn": [
+      "ಆಧಾರ್ ಕಾರ್ಡ್",
+      "ಬ್ಯಾಂಕ್ ಖಾತೆ ವಿವರ",
+      "ಆರ್.ಟಿ.ಸಿ ಪಹಣಿ",
+      "ಬಿತ್ತನೆ ಪ್ರಮಾಣಪತ್ರ"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "बैंक पासबुक",
+      "भूमि रिकॉर्ड",
+      "बुवाई प्रमाण पत्र"
+    ],
+    "why_recommended_en": "You cultivate notified crops in Karnataka. Your crop can be protected against drought, heavy rains and pests with just 2% premium.",
+    "why_recommended_kn": "ನೀವು ಅಧಿಸೂಚಿತ ಬೆಳೆ ಬೆಳೆಯುತ್ತಿದ್ದೀರಿ. ಕೇವಲ ಶೇ 2 ರಷ್ಟು ಪ್ರೀಮಿಯಂ ಕಂತು ಪಾವತಿಸಿ ಅಕಾಲಿಕ ಮಳೆ ಮತ್ತು ಬೆಳೆ ಹಾನಿಯಿಂದ ಸಂಪೂರ್ಣ ರಕ್ಷಣೆ ಪಡೆಯಬಹುದು.",
+    "why_recommended_hi": "आप अधिसूचित फसल उगाते हैं। केवल 2% प्रीमियम देकर अपनी फसल को सूखे, बाढ़ और कीटों से सुरक्षित कर सकते हैं।"
+  },
+  {
+    "id": "KCC",
+    "name": "Kisan Credit Card",
+    "full_name": "Kisan Credit Card Scheme",
+    "level": "Central",
+    "benefit": "Credit up to ₹3 lakh at 4% interest rate",
+    "eligibility": {
+      "land_max_acres": 9999,
+      "gender": "any",
+      "categories": [
+        "small",
+        "marginal",
+        "large"
+      ],
+      "crops": [
+        "any"
+      ]
+    },
+    "documents": [
+      "Aadhaar",
+      "Land Records",
+      "Passport Photo",
+      "Bank Statement"
+    ],
+    "portal_url": "https://fasalrin.gov.in",
+    "apply_url": "https://pmkisan.gov.in/Documents/KCC_Form.pdf",
+    "description": "Easy credit for purchasing seeds, fertilizers, pesticides and other farming inputs. Repay after harvest.",
+    "icon": "💳",
+    "tags": [
+      "credit",
+      "loan",
+      "farming inputs"
+    ],
+    "name_kn": "ಕಿಸಾನ್ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ (ಕಡಿಮೆ ಬಡ್ಡಿ ಕೃಷಿ ಸಾಲ)",
+    "name_hi": "किसान क्रेडिट कार्ड (सस्ता कृषि ऋण)",
+    "benefit_kn": "ಶೇಕಡಾ 4 ರ ಅತ್ಯಂತ ಕಡಿಮೆ ಬಡ್ಡಿದರದಲ್ಲಿ ₹3 ಲಕ್ಷದವರೆಗೆ ಸಾಲ ಸೌಲಭ್ಯ",
+    "benefit_hi": "4% की रियायती ब्याज दर पर ₹3 लाख तक का कृषि ऋण",
+    "department": "NABARD & Reserve Bank of India",
+    "official_portal": "https://fasalrin.gov.in",
+    "verified_date": "2026-11-01",
+    "required_docs": [
+      "Aadhaar Card",
+      "Land Records (RTC)",
+      "Passport Size Photo",
+      "Bank Statement"
+    ],
+    "docs_kn": [
+      "ಆಧಾರ್ ಕಾರ್ಡ್",
+      "ಆರ್.ಟಿ.ಸಿ ಪಹಣಿ",
+      "ಭಾವಚಿತ್ರ",
+      "ಬ್ಯಾಂಕ್ ವಿವರ"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "जमीन का रिकॉर्ड",
+      "पासपोर्ट फोटो",
+      "बैंक विवरण"
+    ],
+    "why_recommended_en": "Provides timely working capital for seeds, fertilizers, and pesticide inputs at an attractive subsidized 4% interest rate.",
+    "why_recommended_kn": "ಬೀಜ, ರಸಗೊಬ್ಬರ ಮತ್ತು ಕೃಷಿ ಖರ್ಚುಗಳಿಗೆ ಕೇವಲ ಶೇ 4 ರ ಬಡ್ಡಿದರದಲ್ಲಿ ಸುಲಭ ಸಾಲ ಒದಗಿಸುತ್ತದೆ. ಕೊಯ್ಲಿನ ನಂತರ ಮರುಪಾವತಿಸಬಹುದು.",
+    "why_recommended_hi": "बीज, खाद और कृषि लागत के लिए मात्र 4% ब्याज पर आसान ऋण उपलब्ध कराता है।"
+  },
+  {
+    "id": "PMISY",
+    "name": "PM Krishi Sinchai Yojana",
+    "full_name": "Pradhan Mantri Krishi Sinchai Yojana",
+    "level": "Central",
+    "benefit": "Subsidy up to 55% on drip/sprinkler irrigation equipment",
+    "eligibility": {
+      "land_max_acres": 9999,
+      "gender": "any",
+      "categories": [
+        "small",
+        "marginal"
+      ],
+      "crops": [
+        "any"
+      ]
+    },
+    "documents": [
+      "Aadhaar",
+      "Land Records",
+      "Bank Account"
+    ],
+    "apply_url": "https://pmksy.gov.in",
+    "description": "More crop per drop. Provides subsidy for micro-irrigation systems to improve water efficiency.",
+    "icon": "💧",
+    "tags": [
+      "irrigation",
+      "water",
+      "subsidy",
+      "drip irrigation"
+    ],
+    "name_kn": "ಪಿಎಂ ಕೃಷಿ ಸಿಂಚಾಯಿ ಯೋಜನೆ (ಹನಿ ನೀರಾವರಿ ಸಹಾಯಧನ)",
+    "name_hi": "प्रधानमंत्री कृषि सिंचाई योजना (ड्रिप सब्सिडी)",
+    "benefit_kn": "ಹನಿ ಮತ್ತು ತುಂತುರು ನೀರಾವರಿ ಉಪಕರಣಗಳಿಗೆ ಶೇಕಡಾ 55 ರವರೆಗೆ ಸಬ್ಸಿಡಿ",
+    "benefit_hi": "ड्रिप और स्प्रिंकलर सिंचाई उपकरणों पर 55% तक की सब्सिडी",
+    "department": "Ministry of Jal Shakti & Dept. of Agriculture, GoI",
+    "official_portal": "https://pmksy.gov.in",
+    "verified_date": "2026-10-25",
+    "required_docs": [
+      "Aadhaar Card",
+      "RTC Land Records",
+      "Electricity Bill / Borewell Proof",
+      "Bank Passbook"
+    ],
+    "docs_kn": [
+      "ಆಧಾರ್ ಕಾರ್ಡ್",
+      "ಆರ್.ಟಿ.ಸಿ ಪಹಣಿ",
+      "ಕೊಳವೆಬಾವಿ ವಿವರ",
+      "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "जमीन का रिकॉर्ड",
+      "बिजली बिल / नलकूप प्रमाण",
+      "बैंक पासबुक"
+    ],
+    "why_recommended_en": "You indicated water/irrigation as a priority. This scheme grants up to 55% government subsidy on modern drip irrigation systems.",
+    "why_recommended_kn": "ನೀವು ನೀರಾವರಿಗೆ ಆದ್ಯತೆ ನೀಡಿದ್ದೀರಿ. ಈ ಯೋಜನೆಯಡಿ ಆಧುನಿಕ ಹನಿ ನೀರಾವರಿ ಅಳವಡಿಕೆಗೆ ಶೇ 55 ರಷ್ಟು ಸರಕಾರಿ ಸಹಾಯಧನ ದೊರೆಯಲಿದೆ.",
+    "why_recommended_hi": "आपने सिंचाई को प्राथमिकता दी है। यह योजना ड्रिप सिंचाई प्रणाली पर 55% तक सरकारी सब्सिडी देती है।"
+  },
+  {
+    "id": "RAITHA_SIRI",
+    "name": "Raitha Siri",
+    "full_name": "Karnataka Raitha Siri Scheme",
+    "level": "Karnataka",
+    "benefit": "₹5,000 input subsidy per season for small farmers",
+    "eligibility": {
+      "land_max_acres": 5,
+      "gender": "any",
+      "categories": [
+        "small",
+        "marginal"
+      ],
+      "crops": [
+        "any"
+      ],
+      "districts": [
+        "all Karnataka districts"
+      ]
+    },
+    "documents": [
+      "Aadhaar",
+      "RTC (Bhoomi)",
+      "Bank Passbook"
+    ],
+    "apply_url": "https://raithamitra.karnataka.gov.in",
+    "description": "Karnataka government scheme providing direct financial assistance to small and marginal farmers for agricultural inputs.",
+    "icon": "🌾",
+    "tags": [
+      "karnataka",
+      "input subsidy",
+      "small farmers"
+    ],
+    "name_kn": "ಕರ್ನಾಟಕ ರೈತ ಸಿರಿ ಯೋಜನೆ",
+    "name_hi": "कर्नाटक रैथा सिरी योजना",
+    "benefit_kn": "ಸಣ್ಣ ರೈತರಿಗೆ ಬಿತ್ತನೆ ಬೀಜ ಮತ್ತು ಗೊಬ್ಬರಕ್ಕಾಗಿ ₹5,000 ನೇರ ಸಹಾಯಧನ",
+    "benefit_hi": "छोटे किसानों को बीज और खाद के लिए ₹5,000 प्रत्यक्ष वित्तीय सहायता",
+    "department": "Department of Agriculture, Government of Karnataka",
+    "official_portal": "https://raithamitra.karnataka.gov.in",
+    "verified_date": "2026-11-18",
+    "required_docs": [
+      "Aadhaar Card",
+      "Bhoomi RTC Pahani",
+      "Bank Passbook",
+      "FID (Farmer ID)"
+    ],
+    "docs_kn": [
+      "ಆಧಾರ್ ಕಾರ್ಡ್",
+      "ಭೂಮಿ ಪಹಣಿ (RTC)",
+      "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+      "ರೈತರ ಎಫ್.ಐ.ಡಿ ಸಂಖ್ಯೆ"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "भूमि आरटीसी",
+      "बैंक पासबुक",
+      "किसान एफआईडी आईडी"
+    ],
+    "why_recommended_en": "You are a small/marginal farmer with under 5 acres in Karnataka, making you directly eligible for this state input grant.",
+    "why_recommended_kn": "ನೀವು ಕರ್ನಾಟಕದಲ್ಲಿ 5 ಎಕರೆಗಿಂತ ಕಡಿಮೆ ಜಮೀನು ಹೊಂದಿರುವ ಸಣ್ಣ ರೈತರಾಗಿದ್ದು, ರಾಜ್ಯ ಸರಕಾರದ ₹5,000 ಸಹಾಯಧನಕ್ಕೆ ನೇರ ಅರ್ಹರಾಗಿದ್ದೀರಿ.",
+    "why_recommended_hi": "आप कर्नाटक में 5 एकड़ से कम भूमि वाले छोटे किसान हैं, जिससे आप सीधे इस राज्य सहायता के पात्र हैं।"
+  },
+  {
+    "id": "KRISHI_BHAGYA",
+    "name": "Krishi Bhagya",
+    "full_name": "Karnataka Krishi Bhagya Scheme",
+    "level": "Karnataka",
+    "benefit": "Farm pond construction subsidy up to ₹1.5 lakh + pump set",
+    "eligibility": {
+      "land_max_acres": 9999,
+      "gender": "any",
+      "categories": [
+        "small",
+        "marginal",
+        "large"
+      ],
+      "crops": [
+        "any"
+      ],
+      "districts": [
+        "Northern Karnataka districts preferred"
+      ]
+    },
+    "documents": [
+      "Aadhaar",
+      "RTC",
+      "Application through Raitha Samparka Kendra"
+    ],
+    "apply_url": "https://krishibhagya.karnataka.gov.in",
+    "description": "Creates water harvesting structures (farm ponds) to improve water availability. Includes micro-irrigation and drip systems.",
+    "icon": "🏊",
+    "tags": [
+      "water harvesting",
+      "farm pond",
+      "karnataka",
+      "irrigation"
+    ],
+    "name_kn": "ಕರ್ನಾಟಕ ಕೃಷಿ ಭಾಗ್ಯ ಯೋಜನೆ (ಕೃಷಿ ಹೊಂಡ & ಪಾಲಿಹೌಸ್)",
+    "name_hi": "कर्नाटक कृषि भाग्य योजना (खेत तालाब और पॉलीहाउस)",
+    "benefit_kn": "ಕೃಷಿ ಹೊಂಡ ಮತ್ತು ಪಾಲಿಹೌಸ್ ನಿರ್ಮಾಣಕ್ಕೆ ಶೇಕಡಾ 80-90 ರಷ್ಟು ಸಹಾಯಧನ",
+    "benefit_hi": "खेत तालाब, पॉलीहाउस और शेडनेट के लिए 80-90% तक की भारी सब्सिडी",
+    "department": "Department of Agriculture, Government of Karnataka",
+    "official_portal": "https://raitamitra.karnataka.gov.in/krishibhagya",
+    "verified_date": "2026-11-12",
+    "required_docs": [
+      "Aadhaar Card",
+      "Bhoomi RTC",
+      "Bank Account Details",
+      "Caste Certificate (if SC/ST)"
+    ],
+    "docs_kn": [
+      "ಆಧಾರ್ ಕಾರ್ಡ್",
+      "ಭೂಮಿ ಆರ್.ಟಿ.ಸಿ",
+      "ಬ್ಯಾಂಕ್ ವಿವರ",
+      "ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ (ಅನ್ವಯಿಸಿದರೆ)"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "भूमि आरटीसी",
+      "बैंक विवरण",
+      "जाति प्रमाण पत्र (यदि लागू हो)"
+    ],
+    "why_recommended_en": "Construct rain-water harvesting farm ponds (Krishi Honda) and shade nets with up to 90% government funding.",
+    "why_recommended_kn": "ಮಳೆ ನೀರು ಕೊಯ್ಲು ಕೃಷಿ ಹೊಂಡ ಮತ್ತು ಪಾಲಿಹೌಸ್ ನಿರ್ಮಾಣಕ್ಕೆ ಸರಕಾರದಿಂದ ಶೇ 90 ರವರೆಗೆ ಗರಿಷ್ಠ ಸಹಾಯಧನ ಸಿಗಲಿದೆ.",
+    "why_recommended_hi": "खेत में बारिश का पानी संचय करने के लिए खेत तालाब और शेडनेट निर्माण हेतु 90% तक सब्सिडी प्राप्त करें।"
+  },
+  {
+    "id": "MAHILA_KISAN",
+    "name": "Mahila Kisan Sashaktikaran",
+    "full_name": "Mahila Kisan Sashaktikaran Pariyojana",
+    "level": "Central",
+    "benefit": "Training, tools, and crop support up to ₹40,000",
+    "eligibility": {
+      "land_max_acres": 9999,
+      "gender": "female",
+      "categories": [
+        "small",
+        "marginal"
+      ],
+      "crops": [
+        "any"
+      ]
+    },
+    "documents": [
+      "Aadhaar",
+      "Land Records or Lease",
+      "SHG Membership (preferred)"
+    ],
+    "apply_url": "https://aajeevika.gov.in",
+    "description": "Empowers women farmers with training, improved agricultural practices, access to credit and markets.",
+    "icon": "👩‍🌾",
+    "tags": [
+      "women",
+      "empowerment",
+      "training",
+      "self-help group"
+    ],
+    "name_kn": "Mahila Kisan Sashaktikaran",
+    "name_hi": "Mahila Kisan Sashaktikaran",
+    "benefit_kn": "Training, tools, and crop support up to ₹40,000",
+    "benefit_hi": "Training, tools, and crop support up to ₹40,000",
+    "department": "Ministry of Agriculture",
+    "official_portal": "https://agricoop.gov.in",
+    "verified_date": "2026-11-15",
+    "required_docs": [
+      "Aadhaar",
+      "Land Records or Lease",
+      "SHG Membership (preferred)"
+    ],
+    "docs_kn": [
+      "ಆಧಾರ್ ಕಾರ್ಡ್",
+      "ಭೂಮಿ ದಾಖಲೆ",
+      "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "भूमि रिकॉर्ड",
+      "बैंक पासबुक"
+    ],
+    "why_recommended_en": "This scheme provides valuable benefits for agricultural producers in your region.",
+    "why_recommended_kn": "ಈ ಯೋಜನೆಯು ನಿಮ್ಮ ಪ್ರದೇಶದ ರೈತರಿಗೆ ಉಪಯುಕ್ತ ಸೌಲಭ್ಯಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ.",
+    "why_recommended_hi": "यह योजना आपके क्षेत्र के किसानों के लिए लाभकारी सहायता प्रदान करती है।"
+  },
+  {
+    "id": "NABARD_SHG",
+    "name": "NABARD Women SHG Loan",
+    "full_name": "NABARD Self Help Group Bank Linkage Programme",
+    "level": "Central",
+    "benefit": "Credit up to ₹10 lakh at subsidized rates for women SHGs",
+    "eligibility": {
+      "land_max_acres": 9999,
+      "gender": "female",
+      "categories": [
+        "small",
+        "marginal"
+      ],
+      "crops": [
+        "any"
+      ]
+    },
+    "documents": [
+      "Aadhaar",
+      "SHG Meeting Minutes",
+      "Bank Account"
+    ],
+    "apply_url": "https://www.nabard.org",
+    "description": "Connects women self-help groups to formal banking credit. Groups with 6+ months track record get collateral-free loans.",
+    "icon": "🤝",
+    "tags": [
+      "women",
+      "SHG",
+      "loan",
+      "NABARD"
+    ],
+    "name_kn": "NABARD Women SHG Loan",
+    "name_hi": "NABARD Women SHG Loan",
+    "benefit_kn": "Credit up to ₹10 lakh at subsidized rates for women SHGs",
+    "benefit_hi": "Credit up to ₹10 lakh at subsidized rates for women SHGs",
+    "department": "Ministry of Agriculture",
+    "official_portal": "https://agricoop.gov.in",
+    "verified_date": "2026-11-15",
+    "required_docs": [
+      "Aadhaar",
+      "SHG Meeting Minutes",
+      "Bank Account"
+    ],
+    "docs_kn": [
+      "ಆಧಾರ್ ಕಾರ್ಡ್",
+      "ಭೂಮಿ ದಾಖಲೆ",
+      "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "भूमि रिकॉर्ड",
+      "बैंक पासबुक"
+    ],
+    "why_recommended_en": "This scheme provides valuable benefits for agricultural producers in your region.",
+    "why_recommended_kn": "ಈ ಯೋಜನೆಯು ನಿಮ್ಮ ಪ್ರದೇಶದ ರೈತರಿಗೆ ಉಪಯುಕ್ತ ಸೌಲಭ್ಯಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ.",
+    "why_recommended_hi": "यह योजना आपके क्षेत्र के किसानों के लिए लाभकारी सहायता प्रदान करती है।"
+  },
+  {
+    "id": "STREE_SHAKTI",
+    "name": "Karnataka Stree Shakti",
+    "full_name": "Karnataka Stree Shakti Programme",
+    "level": "Karnataka",
+    "benefit": "Training, microfinance, and enterprise support for rural women",
+    "eligibility": {
+      "land_max_acres": 9999,
+      "gender": "female",
+      "categories": [
+        "small",
+        "marginal"
+      ],
+      "crops": [
+        "any"
+      ],
+      "districts": [
+        "all Karnataka"
+      ]
+    },
+    "documents": [
+      "Aadhaar",
+      "BPL Card (preferred)",
+      "Bank Account"
+    ],
+    "apply_url": "https://wcd.kar.nic.in",
+    "description": "Karnataka's flagship women empowerment program. Provides microfinance, business training, and government linkages for rural women.",
+    "icon": "💪",
+    "tags": [
+      "women",
+      "karnataka",
+      "microfinance",
+      "rural"
+    ],
+    "name_kn": "Karnataka Stree Shakti",
+    "name_hi": "Karnataka Stree Shakti",
+    "benefit_kn": "Training, microfinance, and enterprise support for rural women",
+    "benefit_hi": "Training, microfinance, and enterprise support for rural women",
+    "department": "Ministry of Agriculture",
+    "official_portal": "https://agricoop.gov.in",
+    "verified_date": "2026-11-15",
+    "required_docs": [
+      "Aadhaar",
+      "BPL Card (preferred)",
+      "Bank Account"
+    ],
+    "docs_kn": [
+      "ಆಧಾರ್ ಕಾರ್ಡ್",
+      "ಭೂಮಿ ದಾಖಲೆ",
+      "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "भूमि रिकॉर्ड",
+      "बैंक पासबुक"
+    ],
+    "why_recommended_en": "This scheme provides valuable benefits for agricultural producers in your region.",
+    "why_recommended_kn": "ಈ ಯೋಜನೆಯು ನಿಮ್ಮ ಪ್ರದೇಶದ ರೈತರಿಗೆ ಉಪಯುಕ್ತ ಸೌಲಭ್ಯಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ.",
+    "why_recommended_hi": "यह योजना आपके क्षेत्र के किसानों के लिए लाभकारी सहायता प्रदान करती है।"
+  },
+  {
+    "id": "PM_AWAS_GRAMIN",
+    "name": "PM Awas Yojana Gramin",
+    "full_name": "Pradhan Mantri Awas Yojana — Gramin",
+    "level": "Central",
+    "benefit": "₹1.2 lakh grant for construction of pucca house in plains",
+    "eligibility": {
+      "land_max_acres": 9999,
+      "gender": "any",
+      "categories": [
+        "small",
+        "marginal"
+      ],
+      "crops": [
+        "any"
+      ],
+      "bpl": true
+    },
+    "documents": [
+      "Aadhaar",
+      "SECC 2011 listing",
+      "Bank Account"
+    ],
+    "apply_url": "https://pmayg.nic.in",
+    "description": "Housing for rural poor. Priority to SC/ST, women-headed households, and disabled farmers.",
+    "icon": "🏠",
+    "tags": [
+      "housing",
+      "rural",
+      "BPL",
+      "shelter"
+    ],
+    "name_kn": "PM Awas Yojana Gramin",
+    "name_hi": "PM Awas Yojana Gramin",
+    "benefit_kn": "₹1.2 lakh grant for construction of pucca house in plains",
+    "benefit_hi": "₹1.2 lakh grant for construction of pucca house in plains",
+    "department": "Ministry of Agriculture",
+    "official_portal": "https://agricoop.gov.in",
+    "verified_date": "2026-11-15",
+    "required_docs": [
+      "Aadhaar",
+      "SECC 2011 listing",
+      "Bank Account"
+    ],
+    "docs_kn": [
+      "ಆಧಾರ್ ಕಾರ್ಡ್",
+      "ಭೂಮಿ ದಾಖಲೆ",
+      "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "भूमि रिकॉर्ड",
+      "बैंक पासबुक"
+    ],
+    "why_recommended_en": "This scheme provides valuable benefits for agricultural producers in your region.",
+    "why_recommended_kn": "ಈ ಯೋಜನೆಯು ನಿಮ್ಮ ಪ್ರದೇಶದ ರೈತರಿಗೆ ಉಪಯುಕ್ತ ಸೌಲಭ್ಯಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ.",
+    "why_recommended_hi": "यह योजना आपके क्षेत्र के किसानों के लिए लाभकारी सहायता प्रदान करती है।"
+  },
+  {
+    "id": "KISAN_VIKAS_PATRA",
+    "name": "Kisan Vikas Patra",
+    "full_name": "Kisan Vikas Patra",
+    "level": "Central",
+    "benefit": "Investment doubles in 115 months — 7.5% annual returns",
+    "eligibility": {
+      "land_max_acres": 9999,
+      "gender": "any",
+      "categories": [
+        "small",
+        "marginal",
+        "large"
+      ],
+      "crops": [
+        "any"
+      ]
+    },
+    "documents": [
+      "Aadhaar",
+      "PAN (for >₹50,000)",
+      "Bank Account"
+    ],
+    "apply_url": "https://indiapost.gov.in",
+    "description": "Savings instrument from Post Office. Minimum investment ₹1,000. Safe way for farmers to invest surplus income.",
+    "icon": "📈",
+    "tags": [
+      "savings",
+      "investment",
+      "post office"
+    ],
+    "name_kn": "Kisan Vikas Patra",
+    "name_hi": "Kisan Vikas Patra",
+    "benefit_kn": "Investment doubles in 115 months — 7.5% annual returns",
+    "benefit_hi": "Investment doubles in 115 months — 7.5% annual returns",
+    "department": "Ministry of Agriculture",
+    "official_portal": "https://agricoop.gov.in",
+    "verified_date": "2026-11-15",
+    "required_docs": [
+      "Aadhaar",
+      "PAN (for >₹50,000)",
+      "Bank Account"
+    ],
+    "docs_kn": [
+      "ಆಧಾರ್ ಕಾರ್ಡ್",
+      "ಭೂಮಿ ದಾಖಲೆ",
+      "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "भूमि रिकॉर्ड",
+      "बैंक पासबुक"
+    ],
+    "why_recommended_en": "This scheme provides valuable benefits for agricultural producers in your region.",
+    "why_recommended_kn": "ಈ ಯೋಜನೆಯು ನಿಮ್ಮ ಪ್ರದೇಶದ ರೈತರಿಗೆ ಉಪಯುಕ್ತ ಸೌಲಭ್ಯಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ.",
+    "why_recommended_hi": "यह योजना आपके क्षेत्र के किसानों के लिए लाभकारी सहायता प्रदान करती है।"
+  },
+  {
+    "id": "SOIL_HEALTH_CARD",
+    "name": "Soil Health Card",
+    "full_name": "Soil Health Card Scheme",
+    "level": "Central",
+    "benefit": "Free soil testing + personalized fertilizer recommendation",
+    "eligibility": {
+      "land_max_acres": 9999,
+      "gender": "any",
+      "categories": [
+        "small",
+        "marginal",
+        "large"
+      ],
+      "crops": [
+        "any"
+      ]
+    },
+    "documents": [
+      "Aadhaar",
+      "Land Records"
+    ],
+    "apply_url": "https://soilhealth.dac.gov.in",
+    "description": "Free soil testing done by government. Get recommendations for exact quantity of fertilizers needed — save money, improve yield.",
+    "icon": "🌱",
+    "tags": [
+      "soil",
+      "free testing",
+      "fertilizer",
+      "yield improvement"
+    ],
+    "name_kn": "Soil Health Card",
+    "name_hi": "Soil Health Card",
+    "benefit_kn": "Free soil testing + personalized fertilizer recommendation",
+    "benefit_hi": "Free soil testing + personalized fertilizer recommendation",
+    "department": "Ministry of Agriculture",
+    "official_portal": "https://agricoop.gov.in",
+    "verified_date": "2026-11-15",
+    "required_docs": [
+      "Aadhaar",
+      "Land Records"
+    ],
+    "docs_kn": [
+      "ಆಧಾರ್ ಕಾರ್ಡ್",
+      "ಭೂಮಿ ದಾಖಲೆ",
+      "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "भूमि रिकॉर्ड",
+      "बैंक पासबुक"
+    ],
+    "why_recommended_en": "This scheme provides valuable benefits for agricultural producers in your region.",
+    "why_recommended_kn": "ಈ ಯೋಜನೆಯು ನಿಮ್ಮ ಪ್ರದೇಶದ ರೈತರಿಗೆ ಉಪಯುಕ್ತ ಸೌಲಭ್ಯಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ.",
+    "why_recommended_hi": "यह योजना आपके क्षेत्र के किसानों के लिए लाभकारी सहायता प्रदान करती है।"
+  },
+  {
+    "id": "KARNATAKA_RT",
+    "name": "Raitha Thozha",
+    "full_name": "Karnataka Raitha Thozha Scheme",
+    "level": "Karnataka",
+    "benefit": "Free agri-extension service + expert visits to farm",
+    "eligibility": {
+      "land_max_acres": 9999,
+      "gender": "any",
+      "categories": [
+        "small",
+        "marginal"
+      ],
+      "crops": [
+        "tomato",
+        "onion",
+        "potato",
+        "sugarcane",
+        "areca"
+      ],
+      "districts": [
+        "all Karnataka"
+      ]
+    },
+    "documents": [
+      "Aadhaar",
+      "RTC"
+    ],
+    "apply_url": "https://raithamitra.karnataka.gov.in",
+    "description": "Free advisory service. An agriculture officer visits your farm and gives crop-specific advice. Call 1800-425-1661.",
+    "icon": "👨‍💼",
+    "tags": [
+      "advisory",
+      "extension",
+      "free service",
+      "karnataka"
+    ],
+    "name_kn": "Raitha Thozha",
+    "name_hi": "Raitha Thozha",
+    "benefit_kn": "Free agri-extension service + expert visits to farm",
+    "benefit_hi": "Free agri-extension service + expert visits to farm",
+    "department": "Ministry of Agriculture",
+    "official_portal": "https://agricoop.gov.in",
+    "verified_date": "2026-11-15",
+    "required_docs": [
+      "Aadhaar",
+      "RTC"
+    ],
+    "docs_kn": [
+      "ಆಧಾರ್ ಕಾರ್ಡ್",
+      "ಭೂಮಿ ದಾಖಲೆ",
+      "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "भूमि रिकॉर्ड",
+      "बैंक पासबुक"
+    ],
+    "why_recommended_en": "This scheme provides valuable benefits for agricultural producers in your region.",
+    "why_recommended_kn": "ಈ ಯೋಜನೆಯು ನಿಮ್ಮ ಪ್ರದೇಶದ ರೈತರಿಗೆ ಉಪಯುಕ್ತ ಸೌಲಭ್ಯಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ.",
+    "why_recommended_hi": "यह योजना आपके क्षेत्र के किसानों के लिए लाभकारी सहायता प्रदान करती है।"
+  },
+  {
+    "id": "BHOOMI_PORTAL",
+    "name": "Bhoomi Land Records",
+    "full_name": "Karnataka Bhoomi Online Land Records",
+    "level": "Karnataka",
+    "benefit": "Free online access to RTC, mutation, and land history",
+    "eligibility": {
+      "land_max_acres": 9999,
+      "gender": "any",
+      "categories": [
+        "small",
+        "marginal",
+        "large"
+      ],
+      "crops": [
+        "any"
+      ]
+    },
+    "documents": [
+      "Survey Number"
+    ],
+    "apply_url": "https://landrecords.karnataka.gov.in",
+    "description": "Check your land records online free. Get RTC (pahani) instantly. No need to visit tehsil office.",
+    "icon": "📋",
+    "tags": [
+      "land records",
+      "RTC",
+      "bhoomi",
+      "karnataka",
+      "digital"
+    ],
+    "name_kn": "Bhoomi Land Records",
+    "name_hi": "Bhoomi Land Records",
+    "benefit_kn": "Free online access to RTC, mutation, and land history",
+    "benefit_hi": "Free online access to RTC, mutation, and land history",
+    "department": "Ministry of Agriculture",
+    "official_portal": "https://agricoop.gov.in",
+    "verified_date": "2026-11-15",
+    "required_docs": [
+      "Survey Number"
+    ],
+    "docs_kn": [
+      "ಆಧಾರ್ ಕಾರ್ಡ್",
+      "ಭೂಮಿ ದಾಖಲೆ",
+      "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "भूमि रिकॉर्ड",
+      "बैंक पासबुक"
+    ],
+    "why_recommended_en": "This scheme provides valuable benefits for agricultural producers in your region.",
+    "why_recommended_kn": "ಈ ಯೋಜನೆಯು ನಿಮ್ಮ ಪ್ರದೇಶದ ರೈತರಿಗೆ ಉಪಯುಕ್ತ ಸೌಲಭ್ಯಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ.",
+    "why_recommended_hi": "यह योजना आपके क्षेत्र के किसानों के लिए लाभकारी सहायता प्रदान करती है।"
+  },
+  {
+    "id": "POSTMATRIC_SC",
+    "name": "Post-Matric Scholarship (SC/ST)",
+    "full_name": "Post-Matric Scholarship for SC/ST Students",
+    "level": "Central",
+    "benefit": "Full tuition fee + maintenance allowance for study",
+    "eligibility": {
+      "land_max_acres": 9999,
+      "gender": "any",
+      "categories": [
+        "small",
+        "marginal"
+      ],
+      "crops": [
+        "any"
+      ],
+      "caste": [
+        "SC",
+        "ST"
+      ],
+      "for_students": true
+    },
+    "documents": [
+      "Aadhaar",
+      "Caste Certificate",
+      "Income Certificate",
+      "Previous Marksheet"
+    ],
+    "apply_url": "https://scholarships.gov.in",
+    "description": "Children of SC/ST farmers studying after 10th can get full scholarship. Family income must be below ₹2.5 lakh/year.",
+    "icon": "🎓",
+    "tags": [
+      "education",
+      "scholarship",
+      "SC/ST",
+      "students"
+    ],
+    "name_kn": "Post-Matric Scholarship (SC/ST)",
+    "name_hi": "Post-Matric Scholarship (SC/ST)",
+    "benefit_kn": "Full tuition fee + maintenance allowance for study",
+    "benefit_hi": "Full tuition fee + maintenance allowance for study",
+    "department": "Ministry of Agriculture",
+    "official_portal": "https://agricoop.gov.in",
+    "verified_date": "2026-11-15",
+    "required_docs": [
+      "Aadhaar",
+      "Caste Certificate",
+      "Income Certificate",
+      "Previous Marksheet"
+    ],
+    "docs_kn": [
+      "ಆಧಾರ್ ಕಾರ್ಡ್",
+      "ಭೂಮಿ ದಾಖಲೆ",
+      "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "भूमि रिकॉर्ड",
+      "बैंक पासबुक"
+    ],
+    "why_recommended_en": "This scheme provides valuable benefits for agricultural producers in your region.",
+    "why_recommended_kn": "ಈ ಯೋಜನೆಯು ನಿಮ್ಮ ಪ್ರದೇಶದ ರೈತರಿಗೆ ಉಪಯುಕ್ತ ಸೌಲಭ್ಯಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ.",
+    "why_recommended_hi": "यह योजना आपके क्षेत्र के किसानों के लिए लाभकारी सहायता प्रदान करती है।"
+  },
+  {
+    "id": "KARNATAKA_RAJYOTSAVA",
+    "name": "Karnataka Rajyotsava Scholarship",
+    "full_name": "Karnataka Rajyotsava Vidya Nidhi",
+    "level": "Karnataka",
+    "benefit": "₹2,000–₹5,000/year for meritorious farmer family students",
+    "eligibility": {
+      "land_max_acres": 9999,
+      "gender": "any",
+      "categories": [
+        "small",
+        "marginal"
+      ],
+      "crops": [
+        "any"
+      ],
+      "for_students": true
+    },
+    "documents": [
+      "Aadhaar",
+      "Income Certificate (farmer)",
+      "Marks Card"
+    ],
+    "apply_url": "https://karepass.cgg.gov.in",
+    "description": "Merit-based scholarship for children of farmers. Available for PUC, Degree, and professional courses.",
+    "icon": "⭐",
+    "tags": [
+      "scholarship",
+      "karnataka",
+      "education",
+      "merit"
+    ],
+    "name_kn": "Karnataka Rajyotsava Scholarship",
+    "name_hi": "Karnataka Rajyotsava Scholarship",
+    "benefit_kn": "₹2,000–₹5,000/year for meritorious farmer family students",
+    "benefit_hi": "₹2,000–₹5,000/year for meritorious farmer family students",
+    "department": "Ministry of Agriculture",
+    "official_portal": "https://agricoop.gov.in",
+    "verified_date": "2026-11-15",
+    "required_docs": [
+      "Aadhaar",
+      "Income Certificate (farmer)",
+      "Marks Card"
+    ],
+    "docs_kn": [
+      "ಆಧಾರ್ ಕಾರ್ಡ್",
+      "ಭೂಮಿ ದಾಖಲೆ",
+      "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "भूमि रिकॉर्ड",
+      "बैंक पासबुक"
+    ],
+    "why_recommended_en": "This scheme provides valuable benefits for agricultural producers in your region.",
+    "why_recommended_kn": "ಈ ಯೋಜನೆಯು ನಿಮ್ಮ ಪ್ರದೇಶದ ರೈತರಿಗೆ ಉಪಯುಕ್ತ ಸೌಲಭ್ಯಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ.",
+    "why_recommended_hi": "यह योजना आपके क्षेत्र के किसानों के लिए लाभकारी सहायता प्रदान करती है।"
+  },
+  {
+    "id": "NABARD_FPO",
+    "name": "NABARD FPO Support",
+    "full_name": "NABARD Farmer Producer Organisation Support",
+    "level": "Central",
+    "benefit": "Grant up to ₹15 lakh + credit guarantee for farmer groups",
+    "eligibility": {
+      "land_max_acres": 9999,
+      "gender": "any",
+      "categories": [
+        "small",
+        "marginal"
+      ],
+      "crops": [
+        "any"
+      ],
+      "group_size_min": 10
+    },
+    "documents": [
+      "Group Registration",
+      "Aadhaar of all members",
+      "Business Plan"
+    ],
+    "apply_url": "https://www.nabard.org",
+    "description": "10+ farmers can form an FPO and get grant, training, and credit support. Pool resources to sell directly to buyers.",
+    "icon": "🌐",
+    "tags": [
+      "FPO",
+      "group farming",
+      "NABARD",
+      "collective"
+    ],
+    "name_kn": "NABARD FPO Support",
+    "name_hi": "NABARD FPO Support",
+    "benefit_kn": "Grant up to ₹15 lakh + credit guarantee for farmer groups",
+    "benefit_hi": "Grant up to ₹15 lakh + credit guarantee for farmer groups",
+    "department": "Ministry of Agriculture",
+    "official_portal": "https://agricoop.gov.in",
+    "verified_date": "2026-11-15",
+    "required_docs": [
+      "Group Registration",
+      "Aadhaar of all members",
+      "Business Plan"
+    ],
+    "docs_kn": [
+      "ಆಧಾರ್ ಕಾರ್ಡ್",
+      "ಭೂಮಿ ದಾಖಲೆ",
+      "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "भूमि रिकॉर्ड",
+      "बैंक पासबुक"
+    ],
+    "why_recommended_en": "This scheme provides valuable benefits for agricultural producers in your region.",
+    "why_recommended_kn": "ಈ ಯೋಜನೆಯು ನಿಮ್ಮ ಪ್ರದೇಶದ ರೈತರಿಗೆ ಉಪಯುಕ್ತ ಸೌಲಭ್ಯಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ.",
+    "why_recommended_hi": "यह योजना आपके क्षेत्र के किसानों के लिए लाभकारी सहायता प्रदान करती है।"
+  },
+  {
+    "id": "ANNA_BHAGYA",
+    "name": "Anna Bhagya",
+    "full_name": "Karnataka Anna Bhagya Scheme",
+    "level": "Karnataka",
+    "benefit": "5kg free rice per month per family member (BPL)",
+    "eligibility": {
+      "land_max_acres": 9999,
+      "gender": "any",
+      "categories": [
+        "small",
+        "marginal"
+      ],
+      "crops": [
+        "any"
+      ],
+      "bpl": true
+    },
+    "documents": [
+      "Ration Card",
+      "Aadhaar"
+    ],
+    "apply_url": "https://ahara.kar.nic.in",
+    "description": "Karnataka government provides 5 kg rice free per person per month to BPL families through PDS fair price shops.",
+    "icon": "🍚",
+    "tags": [
+      "food security",
+      "ration",
+      "BPL",
+      "karnataka"
+    ],
+    "name_kn": "Anna Bhagya",
+    "name_hi": "Anna Bhagya",
+    "benefit_kn": "5kg free rice per month per family member (BPL)",
+    "benefit_hi": "5kg free rice per month per family member (BPL)",
+    "department": "Ministry of Agriculture",
+    "official_portal": "https://agricoop.gov.in",
+    "verified_date": "2026-11-15",
+    "required_docs": [
+      "Ration Card",
+      "Aadhaar"
+    ],
+    "docs_kn": [
+      "ಆಧಾರ್ ಕಾರ್ಡ್",
+      "ಭೂಮಿ ದಾಖಲೆ",
+      "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "भूमि रिकॉर्ड",
+      "बैंक पासबुक"
+    ],
+    "why_recommended_en": "This scheme provides valuable benefits for agricultural producers in your region.",
+    "why_recommended_kn": "ಈ ಯೋಜನೆಯು ನಿಮ್ಮ ಪ್ರದೇಶದ ರೈತರಿಗೆ ಉಪಯುಕ್ತ ಸೌಲಭ್ಯಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ.",
+    "why_recommended_hi": "यह योजना आपके क्षेत्र के किसानों के लिए लाभकारी सहायता प्रदान करती है।"
+  },
+  {
+    "id": "MNREGA",
+    "name": "MNREGA",
+    "full_name": "Mahatma Gandhi National Rural Employment Guarantee Act",
+    "level": "Central",
+    "benefit": "100 days guaranteed work at ₹309/day (Karnataka)",
+    "eligibility": {
+      "land_max_acres": 9999,
+      "gender": "any",
+      "categories": [
+        "small",
+        "marginal"
+      ],
+      "crops": [
+        "any"
+      ]
+    },
+    "documents": [
+      "Aadhaar",
+      "Job Card (Gram Panchayat)"
+    ],
+    "apply_url": "https://nrega.nic.in",
+    "description": "Guaranteed 100 days work per year near your village. Can also fund farm pond, bunding, and land development on own farm.",
+    "icon": "⛏️",
+    "tags": [
+      "employment",
+      "wages",
+      "farm development",
+      "gram panchayat"
+    ],
+    "name_kn": "MNREGA",
+    "name_hi": "MNREGA",
+    "benefit_kn": "100 days guaranteed work at ₹309/day (Karnataka)",
+    "benefit_hi": "100 days guaranteed work at ₹309/day (Karnataka)",
+    "department": "Ministry of Agriculture",
+    "official_portal": "https://agricoop.gov.in",
+    "verified_date": "2026-11-15",
+    "required_docs": [
+      "Aadhaar",
+      "Job Card (Gram Panchayat)"
+    ],
+    "docs_kn": [
+      "ಆಧಾರ್ ಕಾರ್ಡ್",
+      "ಭೂಮಿ ದಾಖಲೆ",
+      "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "भूमि रिकॉर्ड",
+      "बैंक पासबुक"
+    ],
+    "why_recommended_en": "This scheme provides valuable benefits for agricultural producers in your region.",
+    "why_recommended_kn": "ಈ ಯೋಜನೆಯು ನಿಮ್ಮ ಪ್ರದೇಶದ ರೈತರಿಗೆ ಉಪಯುಕ್ತ ಸೌಲಭ್ಯಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ.",
+    "why_recommended_hi": "यह योजना आपके क्षेत्र के किसानों के लिए लाभकारी सहायता प्रदान करती है।"
+  },
+  {
+    "id": "E_NAM",
+    "name": "e-NAM Portal",
+    "full_name": "National Agriculture Market",
+    "level": "Central",
+    "benefit": "Sell crops at best price across India without middlemen",
+    "eligibility": {
+      "land_max_acres": 9999,
+      "gender": "any",
+      "categories": [
+        "small",
+        "marginal",
+        "large"
+      ],
+      "crops": [
+        "tomato",
+        "onion",
+        "potato",
+        "wheat",
+        "rice",
+        "cotton"
+      ]
+    },
+    "documents": [
+      "Aadhaar",
+      "Bank Account",
+      "Mobile Number"
+    ],
+    "apply_url": "https://enam.gov.in",
+    "description": "Online mandi platform. Register and auction your produce to buyers across state from your phone. Better price discovery.",
+    "icon": "🛒",
+    "tags": [
+      "marketplace",
+      "better price",
+      "digital mandi",
+      "buyers"
+    ],
+    "name_kn": "e-NAM Portal",
+    "name_hi": "e-NAM Portal",
+    "benefit_kn": "Sell crops at best price across India without middlemen",
+    "benefit_hi": "Sell crops at best price across India without middlemen",
+    "department": "Ministry of Agriculture",
+    "official_portal": "https://agricoop.gov.in",
+    "verified_date": "2026-11-15",
+    "required_docs": [
+      "Aadhaar",
+      "Bank Account",
+      "Mobile Number"
+    ],
+    "docs_kn": [
+      "ಆಧಾರ್ ಕಾರ್ಡ್",
+      "ಭೂಮಿ ದಾಖಲೆ",
+      "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್"
+    ],
+    "docs_hi": [
+      "आधार कार्ड",
+      "भूमि रिकॉर्ड",
+      "बैंक पासबुक"
+    ],
+    "why_recommended_en": "This scheme provides valuable benefits for agricultural producers in your region.",
+    "why_recommended_kn": "ಈ ಯೋಜನೆಯು ನಿಮ್ಮ ಪ್ರದೇಶದ ರೈತರಿಗೆ ಉಪಯುಕ್ತ ಸೌಲಭ್ಯಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ.",
+    "why_recommended_hi": "यह योजना आपके क्षेत्र के किसानों के लिए लाभकारी सहायता प्रदान करती है।"
+  }
+]
